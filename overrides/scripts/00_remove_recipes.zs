@@ -1746,3 +1746,12 @@ JEI.hideIngredient(<item:ae2:portable_fluid_cell_64k>);
 JEI.hideIngredient(<item:ae2:portable_fluid_cell_256k>);
 // generators
 JEI.hideIngredient(<item:mekanism:upgrade_stone_generator>);
+craftingTable.remove(<item:extrastorage:iron_crafter>);
+craftingTable.remove(<item:extrastorage:gold_crafter>);
+craftingTable.remove(<item:extrastorage:diamond_crafter>);
+craftingTable.remove(<item:extrastorage:netherite_crafter>);
+JEI.hideIngredient(<item:extrastorage:iron_crafter>);
+JEI.hideIngredient(<item:extrastorage:gold_crafter>);
+JEI.hideIngredient(<item:extrastorage:diamond_crafter>);
+JEI.hideIngredient(<item:extrastorage:netherite_crafter>);
+JEI.hideIngredient(<item:the_vault:shard_pouch>);

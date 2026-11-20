@@ -904,8 +904,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_icebolt",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerNova"
+          "focusAbilityLevelIce_Bolt"
         ],
         "tiers": [
           {
@@ -951,14 +950,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_glacialblast",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerNova"
+          "focusAbilityLevelIce_Bolt"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Ice_Bolt_Blast",
               "levelChange": 1
@@ -967,7 +965,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Ice_Bolt_Blast",
               "levelChange": 2
@@ -976,7 +974,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Ice_Bolt_Blast",
               "levelChange": 3
@@ -985,7 +983,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Ice_Bolt_Blast",
               "levelChange": 4
@@ -998,8 +996,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_nova",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerNova"
+          "focusAbilityLevelNova"
         ],
         "tiers": [
           {
@@ -1045,14 +1042,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_frostnova",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerNova"
+          "focusAbilityLevelNova"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Nova_Slow",
               "levelChange": 1
@@ -1061,7 +1057,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Nova_Slow",
               "levelChange": 2
@@ -1070,7 +1066,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Nova_Slow",
               "levelChange": 3
@@ -1079,7 +1075,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Nova_Slow",
               "levelChange": 4
@@ -1092,14 +1088,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_poisonnova",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerNova"
+          "focusAbilityLevelNova"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Nova_Dot",
               "levelChange": 1
@@ -1108,7 +1103,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Nova_Dot",
               "levelChange": 2
@@ -1117,7 +1112,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Nova_Dot",
               "levelChange": 3
@@ -1126,7 +1121,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Nova_Dot",
               "levelChange": 4
@@ -1139,8 +1134,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_veinminer",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerVeinMiner"
+          "focusAbilityLevelVein_Miner"
         ],
         "tiers": [
           {
@@ -1186,14 +1180,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_veinminerdura",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerVeinMiner"
+          "focusAbilityLevelVein_Miner"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Vein_Miner_Durability",
               "levelChange": 1
@@ -1202,7 +1195,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Vein_Miner_Durability",
               "levelChange": 2
@@ -1211,7 +1204,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Vein_Miner_Durability",
               "levelChange": 3
@@ -1220,7 +1213,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Vein_Miner_Durability",
               "levelChange": 4
@@ -1233,14 +1226,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_veinminervoid",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerVeinMiner"
+          "focusAbilityLevelVein_Miner"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Vein_Miner_Void",
               "levelChange": 1
@@ -1249,7 +1241,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Vein_Miner_Void",
               "levelChange": 2
@@ -1258,7 +1250,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Vein_Miner_Void",
               "levelChange": 3
@@ -1267,7 +1259,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Vein_Miner_Void",
               "levelChange": 4
@@ -1280,8 +1272,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_heal",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerHeal"
+          "focusAbilityLevelHeal"
         ],
         "tiers": [
           {
@@ -1327,14 +1318,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_healgroup",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerHeal"
+          "focusAbilityLevelHeal"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Heal_Group",
               "levelChange": 1
@@ -1343,7 +1333,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Heal_Group",
               "levelChange": 2
@@ -1352,7 +1342,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Heal_Group",
               "levelChange": 3
@@ -1361,7 +1351,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Heal_Group",
               "levelChange": 4
@@ -1374,14 +1364,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_healcleanse",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerHeal"
+          "focusAbilityLevelHeal"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Heal_Cleanse",
               "levelChange": 1
@@ -1390,7 +1379,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Heal_Cleanse",
               "levelChange": 2
@@ -1399,7 +1388,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Heal_Cleanse",
               "levelChange": 3
@@ -1408,7 +1397,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Heal_Cleanse",
               "levelChange": 4
@@ -1421,8 +1410,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_dash",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerDash"
+          "focusAbilityLevelDash"
         ],
         "tiers": [
           {
@@ -1468,14 +1456,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_dashbullet",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerDash"
+          "focusAbilityLevelDash"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Dash_Damage",
               "levelChange": 1
@@ -1484,7 +1471,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Dash_Damage",
               "levelChange": 2
@@ -1493,7 +1480,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Dash_Damage",
               "levelChange": 3
@@ -1502,7 +1489,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Dash_Damage",
               "levelChange": 4
@@ -1515,14 +1502,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_dashwarp",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerDash"
+          "focusAbilityLevelDash"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Dash_Warp",
               "levelChange": 1
@@ -1531,7 +1517,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Dash_Warp",
               "levelChange": 2
@@ -1540,7 +1526,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Dash_Warp",
               "levelChange": 3
@@ -1549,7 +1535,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Dash_Warp",
               "levelChange": 4
@@ -1562,8 +1548,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_ghostwalk",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerGhostWalk"
+          "focusAbilityLevelGhost_Walk"
         ],
         "tiers": [
           {
@@ -1609,14 +1594,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_ghostwalkspirit",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerGhostWalk"
+          "focusAbilityLevelGhost_Walk"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Ghost_Walk_Spirit",
               "levelChange": 1
@@ -1625,7 +1609,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Ghost_Walk_Spirit",
               "levelChange": 2
@@ -1634,7 +1618,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Ghost_Walk_Spirit",
               "levelChange": 3
@@ -1643,7 +1627,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Ghost_Walk_Spirit",
               "levelChange": 4
@@ -1656,8 +1640,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_megajump",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerMegaJump"
+          "focusAbilityLevelMega_Jump"
         ],
         "tiers": [
           {
@@ -1703,14 +1686,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_megajumpdig",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerMegaJump"
+          "focusAbilityLevelMega_Jump"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Mega_Jump_Break_Down",
               "levelChange": 1
@@ -1719,7 +1701,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Mega_Jump_Break_Down",
               "levelChange": 2
@@ -1728,7 +1710,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Mega_Jump_Break_Down",
               "levelChange": 3
@@ -1737,7 +1719,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Mega_Jump_Break_Down",
               "levelChange": 4
@@ -1750,8 +1732,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_rampage",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerRampage"
+          "focusAbilityLevelRampage"
         ],
         "tiers": [
           {
@@ -1797,14 +1778,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_rampage_bloodlust",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerRampage"
+          "focusAbilityLevelRampage"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Rampage_Bloodlust",
               "levelChange": 1
@@ -1813,7 +1793,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Rampage_Bloodlust",
               "levelChange": 2
@@ -1822,7 +1802,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Rampage_Bloodlust",
               "levelChange": 3
@@ -1831,7 +1811,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Rampage_Bloodlust",
               "levelChange": 4
@@ -1844,14 +1824,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_rampage_berserker",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerRampage"
+          "focusAbilityLevelRampage"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Rampage_Berserker",
               "levelChange": 1
@@ -1860,7 +1839,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Rampage_Berserker",
               "levelChange": 2
@@ -1869,7 +1848,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Rampage_Berserker",
               "levelChange": 3
@@ -1878,7 +1857,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Rampage_Berserker",
               "levelChange": 4
@@ -1891,14 +1870,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_rampage_instinct",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerRampage"
+          "focusAbilityLevelRampage"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Rampage_Instinct",
               "levelChange": 1
@@ -1907,7 +1885,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Rampage_Instinct",
               "levelChange": 2
@@ -1916,7 +1894,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Rampage_Instinct",
               "levelChange": 3
@@ -1925,7 +1903,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Rampage_Instinct",
               "levelChange": 4
@@ -1938,8 +1916,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_smite",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerSmite"
+          "focusAbilityLevelSmite"
         ],
         "tiers": [
           {
@@ -1985,14 +1962,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_smitearchon",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerSmite"
+          "focusAbilityLevelSmite"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Smite_Archon",
               "levelChange": 1
@@ -2001,7 +1977,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Smite_Archon",
               "levelChange": 2
@@ -2010,7 +1986,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Smite_Archon",
               "levelChange": 3
@@ -2019,7 +1995,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Smite_Archon",
               "levelChange": 4
@@ -2032,14 +2008,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_smite_blast_wave",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerSmite"
+          "focusAbilityLevelSmite"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Smite_Blast_Wave",
               "levelChange": 1
@@ -2048,7 +2023,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Smite_Blast_Wave",
               "levelChange": 2
@@ -2057,7 +2032,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Smite_Blast_Wave",
               "levelChange": 3
@@ -2066,7 +2041,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Smite_Blast_Wave",
               "levelChange": 4
@@ -2079,8 +2054,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_empower",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerEmpower"
+          "focusAbilityLevelEmpower"
         ],
         "tiers": [
           {
@@ -2126,14 +2100,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_empowericearmor",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerEmpower"
+          "focusAbilityLevelEmpower"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Empower_Ice_Armor",
               "levelChange": 1
@@ -2142,7 +2115,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Empower_Ice_Armor",
               "levelChange": 2
@@ -2151,7 +2124,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Empower_Ice_Armor",
               "levelChange": 3
@@ -2160,7 +2133,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Empower_Ice_Armor",
               "levelChange": 4
@@ -2173,8 +2146,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_hunter",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerHunter"
+          "focusAbilityLevelHunter"
         ],
         "tiers": [
           {
@@ -2220,8 +2192,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_manashield",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerManaShield"
+          "focusAbilityLevelMana_Shield"
         ],
         "tiers": [
           {
@@ -2267,14 +2238,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_manabarrier",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerManaBarrier"
+          "focusAbilityLevelMana_Shield"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Mana_Barrier",
               "levelChange": 1
@@ -2283,7 +2253,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Mana_Barrier",
               "levelChange": 2
@@ -2292,7 +2262,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Mana_Barrier",
               "levelChange": 3
@@ -2301,7 +2271,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Mana_Barrier",
               "levelChange": 4
@@ -2314,8 +2284,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_taunt",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerTaunt"
+          "focusAbilityLevelTaunt"
         ],
         "tiers": [
           {
@@ -2361,14 +2330,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_tauntrepel",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerTaunt"
+          "focusAbilityLevelTaunt"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Taunt_Repel",
               "levelChange": 1
@@ -2377,7 +2345,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Taunt_Repel",
               "levelChange": 2
@@ -2386,7 +2354,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Taunt_Repel",
               "levelChange": 3
@@ -2395,7 +2363,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Taunt_Repel",
               "levelChange": 4
@@ -2408,14 +2376,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_tauntdecoy",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerTaunt"
+          "focusAbilityLevelTaunt"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Taunt_Decoy",
               "levelChange": 1
@@ -2424,7 +2391,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Taunt_Decoy",
               "levelChange": 2
@@ -2433,7 +2400,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Taunt_Decoy",
               "levelChange": 3
@@ -2442,7 +2409,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Taunt_Decoy",
               "levelChange": 4
@@ -2455,8 +2422,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_tauntcharm",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerTaunt"
+          "focusAbilityLevelTaunt"
         ],
         "tiers": [
           {
@@ -2502,8 +2468,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_stonefall",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerStonefall"
+          "focusAbilityLevelStonefall"
         ],
         "tiers": [
           {
@@ -2549,14 +2514,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_stonefallsnow",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerStonefall"
+          "focusAbilityLevelStonefall"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Stonefall_Snow",
               "levelChange": 1
@@ -2565,7 +2529,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Stonefall_Snow",
               "levelChange": 2
@@ -2574,7 +2538,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Stonefall_Snow",
               "levelChange": 3
@@ -2583,7 +2547,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Stonefall_Snow",
               "levelChange": 4
@@ -2596,14 +2560,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_stonefallcold",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerStonefall"
+          "focusAbilityLevelStonefall"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Stonefall_Cold",
               "levelChange": 1
@@ -2612,7 +2575,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Stonefall_Cold",
               "levelChange": 2
@@ -2621,7 +2584,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Stonefall_Cold",
               "levelChange": 3
@@ -2630,7 +2593,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Stonefall_Cold",
               "levelChange": 4
@@ -2643,8 +2606,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_totem",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerTotem"
+          "focusAbilityLevelTotem"
         ],
         "tiers": [
           {
@@ -2690,14 +2652,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_totemwrath",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerTotem"
+          "focusAbilityLevelTotem"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Totem_Player_Damage",
               "levelChange": 1
@@ -2706,7 +2667,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Totem_Player_Damage",
               "levelChange": 2
@@ -2715,7 +2676,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 10,
+            "weight": 0,
             "value": {
               "abilityKey": "Totem_Player_Damage",
               "levelChange": 3
@@ -2724,7 +2685,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 10,
+            "weight": 0,
             "value": {
               "abilityKey": "Totem_Player_Damage",
               "levelChange": 4
@@ -2737,14 +2698,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_totemmana",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerTotem"
+          "focusAbilityLevelTotem"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Totem_Mana_Regen",
               "levelChange": 1
@@ -2753,7 +2713,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Totem_Mana_Regen",
               "levelChange": 2
@@ -2762,7 +2722,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 10,
+            "weight": 0,
             "value": {
               "abilityKey": "Totem_Mana_Regen",
               "levelChange": 3
@@ -2771,7 +2731,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 10,
+            "weight": 0,
             "value": {
               "abilityKey": "Totem_Mana_Regen",
               "levelChange": 4
@@ -2784,14 +2744,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_totemhatred",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerTotem"
+          "focusAbilityLevelTotem"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Totem_Mob_Damage",
               "levelChange": 1
@@ -2800,7 +2759,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Totem_Mob_Damage",
               "levelChange": 2
@@ -2809,7 +2768,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 10,
+            "weight": 0,
             "value": {
               "abilityKey": "Totem_Mob_Damage",
               "levelChange": 3
@@ -2818,7 +2777,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 10,
+            "weight": 0,
             "value": {
               "abilityKey": "Totem_Mob_Damage",
               "levelChange": 4
@@ -2831,8 +2790,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_javelin",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerJavelin"
+          "focusAbilityLevelJavelin"
         ],
         "tiers": [
           {
@@ -2878,14 +2836,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_javelinpiercing",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerJavelin"
+          "focusAbilityLevelJavelin"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Javelin_Piercing",
               "levelChange": 1
@@ -2894,7 +2851,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Javelin_Piercing",
               "levelChange": 2
@@ -2903,7 +2860,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 10,
+            "weight": 0,
             "value": {
               "abilityKey": "Javelin_Piercing",
               "levelChange": 3
@@ -2912,7 +2869,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 10,
+            "weight": 0,
             "value": {
               "abilityKey": "Javelin_Piercing",
               "levelChange": 4
@@ -2925,14 +2882,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_javelinscatter",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerJavelin"
+          "focusAbilityLevelJavelin"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Javelin_Scatter",
               "levelChange": 1
@@ -2941,7 +2897,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Javelin_Scatter",
               "levelChange": 2
@@ -2950,7 +2906,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 10,
+            "weight": 0,
             "value": {
               "abilityKey": "Javelin_Scatter",
               "levelChange": 3
@@ -2959,7 +2915,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 10,
+            "weight": 0,
             "value": {
               "abilityKey": "Javelin_Scatter",
               "levelChange": 4
@@ -2972,14 +2928,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_javelinsight",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerJavelin"
+          "focusAbilityLevelHunter"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Javelin_Sight",
               "levelChange": 1
@@ -2988,7 +2943,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Javelin_Sight",
               "levelChange": 2
@@ -2997,7 +2952,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 10,
+            "weight": 0,
             "value": {
               "abilityKey": "Javelin_Sight",
               "levelChange": 3
@@ -3006,7 +2961,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 10,
+            "weight": 0,
             "value": {
               "abilityKey": "Javelin_Sight",
               "levelChange": 4
@@ -3019,8 +2974,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_shell",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerShell"
+          "focusAbilityLevelShell"
         ],
         "tiers": [
           {
@@ -3066,14 +3020,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_shellporcupine",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerShell"
+          "focusAbilityLevelShell"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Shell_Porcupine",
               "levelChange": 1
@@ -3082,7 +3035,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Shell_Porcupine",
               "levelChange": 2
@@ -3091,7 +3044,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Shell_Porcupine",
               "levelChange": 3
@@ -3100,7 +3053,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Shell_Porcupine",
               "levelChange": 4
@@ -3113,14 +3066,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_shellquill",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerShell"
+          "focusAbilityLevelShell"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Shell_Quill",
               "levelChange": 1
@@ -3129,7 +3081,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Shell_Quill",
               "levelChange": 2
@@ -3138,7 +3090,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Shell_Quill",
               "levelChange": 3
@@ -3147,7 +3099,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 40,
+            "weight": 0,
             "value": {
               "abilityKey": "Shell_Quill",
               "levelChange": 4
@@ -3160,8 +3112,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_fireball",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerFireball"
+          "focusAbilityLevelFireball"
         ],
         "tiers": [
           {
@@ -3207,14 +3158,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_fireballvolley",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerFireball"
+          "focusAbilityLevelFireball"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Fireball_Volley",
               "levelChange": 1
@@ -3223,7 +3173,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Fireball_Volley",
               "levelChange": 2
@@ -3232,7 +3182,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Fireball_Volley",
               "levelChange": 3
@@ -3241,7 +3191,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Fireball_Volley",
               "levelChange": 4
@@ -3254,14 +3204,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_fireballshot",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerFireball"
+          "focusAbilityLevelFireball"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Fireball_Fireshot",
               "levelChange": 1
@@ -3270,7 +3219,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Fireball_Fireshot",
               "levelChange": 2
@@ -3279,7 +3228,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Fireball_Fireshot",
               "levelChange": 3
@@ -3288,7 +3237,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Fireball_Fireshot",
               "levelChange": 4
@@ -3301,8 +3250,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_battlecry",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerBattleCry"
+          "focusAbilityLevelBattle_Cry"
         ],
         "tiers": [
           {
@@ -3348,14 +3296,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_battlecry_spectral",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerBattleCry"
+          "focusAbilityLevelBattle_Cry"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Battle_Cry_Spectral_Strike",
               "levelChange": 1
@@ -3364,7 +3311,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Battle_Cry_Spectral_Strike",
               "levelChange": 2
@@ -3373,7 +3320,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Battle_Cry_Spectral_Strike",
               "levelChange": 3
@@ -3382,7 +3329,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Battle_Cry_Spectral_Strike",
               "levelChange": 4
@@ -3395,14 +3342,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_battlecry_lucky",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerBattleCry"
+          "focusAbilityLevelBattle_Cry"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Battle_Cry_Lucky_Strike",
               "levelChange": 1
@@ -3411,7 +3357,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Battle_Cry_Lucky_Strike",
               "levelChange": 2
@@ -3420,7 +3366,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Battle_Cry_Lucky_Strike",
               "levelChange": 3
@@ -3429,7 +3375,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Battle_Cry_Lucky_Strike",
               "levelChange": 4
@@ -3442,8 +3388,8 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_implode_life_tap",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityImplodeLifeTap"
+          "focusAbilityImplodeLifeTap",
+          "focusAbilityLevelImplode"
         ],
         "tiers": [
           {
@@ -3489,8 +3435,8 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_earthquake",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityEarthquake"
+          "focusAbilityEarthquake",
+          "focusAbilityLevelEarthquake"
         ],
         "tiers": [
           {
@@ -3536,14 +3482,14 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_earthquake_singularity",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityEarthquake"
+          "focusAbilityEarthquake",
+          "focusAbilityLevelEarthquake"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Earthquake_Singularity",
               "levelChange": 1
@@ -3552,7 +3498,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Earthquake_Singularity",
               "levelChange": 2
@@ -3561,7 +3507,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Earthquake_Singularity",
               "levelChange": 3
@@ -3570,7 +3516,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Earthquake_Singularity",
               "levelChange": 4
@@ -3583,14 +3529,14 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_earthquake_tremor",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityEarthquake"
+          "focusAbilityEarthquake",
+          "focusAbilityLevelEarthquake"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Earthquake_Tremor",
               "levelChange": 1
@@ -3599,7 +3545,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Earthquake_Tremor",
               "levelChange": 2
@@ -3608,7 +3554,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Earthquake_Tremor",
               "levelChange": 3
@@ -3617,7 +3563,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Earthquake_Tremor",
               "levelChange": 4
@@ -3630,8 +3576,8 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_grenade_chaos",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityGrenadeChaos"
+          "focusAbilityGrenadeChaos",
+          "focusAbilityLevelGrenade"
         ],
         "tiers": [
           {
@@ -3677,14 +3623,14 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_grenade_sticky",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityGrenadeSticky"
+          "focusAbilityGrenadeSticky",
+          "focusAbilityLevelGrenade"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Grenade_Sticky",
               "levelChange": 1
@@ -3693,7 +3639,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Grenade_Sticky",
               "levelChange": 2
@@ -3702,7 +3648,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Grenade_Sticky",
               "levelChange": 3
@@ -3711,7 +3657,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Grenade_Sticky",
               "levelChange": 4
@@ -3724,14 +3670,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_grenade_toxic",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerGrenadeToxic"
+          "focusAbilityLevelGrenade"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Toxic_Grenade",
               "levelChange": 1
@@ -3740,7 +3685,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Toxic_Grenade",
               "levelChange": 2
@@ -3749,7 +3694,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Toxic_Grenade",
               "levelChange": 3
@@ -3758,7 +3703,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Toxic_Grenade",
               "levelChange": 4
@@ -3771,8 +3716,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_arcane",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerArcane"
+          "focusAbilityLevelArcane"
         ],
         "tiers": [
           {
@@ -3818,14 +3762,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_arcane_rail",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerArcaneRail"
+          "focusAbilityLevelArcane"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Arcane_Rail",
               "levelChange": 1
@@ -3834,7 +3777,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Arcane_Rail",
               "levelChange": 2
@@ -3843,7 +3786,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Arcane_Rail",
               "levelChange": 3
@@ -3852,7 +3795,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Arcane_Rail",
               "levelChange": 4
@@ -3865,14 +3808,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_arcane_prism",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerArcanePrism"
+          "focusAbilityLevelArcane"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Arcane_Prism",
               "levelChange": 1
@@ -3881,7 +3823,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Arcane_Prism",
               "levelChange": 2
@@ -3890,7 +3832,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Arcane_Prism",
               "levelChange": 3
@@ -3899,7 +3841,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Arcane_Prism",
               "levelChange": 4
@@ -3912,8 +3854,7 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_lightning_strike",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerLightningStrike"
+          "focusAbilityLevelChain_Lightning"
         ],
         "tiers": [
           {
@@ -3959,14 +3900,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_lightning_orbs",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerLightningOrbs"
+          "focusAbilityLevelChain_Lightning"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Chain_Lightning_Orbs",
               "levelChange": 1
@@ -3975,7 +3915,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Chain_Lightning_Orbs",
               "levelChange": 2
@@ -3984,7 +3924,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Chain_Lightning_Orbs",
               "levelChange": 3
@@ -3993,7 +3933,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Chain_Lightning_Orbs",
               "levelChange": 4
@@ -4006,14 +3946,13 @@
         "group": "ModAbility",
         "identifier": "the_vault:mod_added_ability_level_charged_bolts",
         "tags": [
-          "focusAbilityPower",
-          "focusAbilityPowerChargedBolts"
+          "focusAbilityLevelChain_Lightning"
         ],
         "tiers": [
           {
             "minLevel": 25,
             "maxLevel": -1,
-            "weight": 20,
+            "weight": 0,
             "value": {
               "abilityKey": "Chain_Lightning_Charged_Bolts",
               "levelChange": 1
@@ -4022,7 +3961,7 @@
           {
             "minLevel": 50,
             "maxLevel": -1,
-            "weight": 8,
+            "weight": 0,
             "value": {
               "abilityKey": "Chain_Lightning_Charged_Bolts",
               "levelChange": 2
@@ -4031,7 +3970,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Chain_Lightning_Charged_Bolts",
               "levelChange": 3
@@ -4040,7 +3979,7 @@
           {
             "minLevel": 101,
             "maxLevel": -1,
-            "weight": 80,
+            "weight": 0,
             "value": {
               "abilityKey": "Chain_Lightning_Charged_Bolts",
               "levelChange": 4
@@ -5874,7 +5813,7 @@
           {
             "minLevel": 0,
             "maxLevel": -1,
-            "weight": 250,
+            "weight": 0,
             "value": {
               "levelChange": 1,
               "abilityKey": "ULTIMATE"
@@ -5883,7 +5822,7 @@
           {
             "minLevel": 0,
             "maxLevel": -1,
-            "weight": 250,
+            "weight": 0,
             "value": {
               "levelChange": 2,
               "abilityKey": "ULTIMATE"
@@ -5892,7 +5831,7 @@
           {
             "minLevel": 0,
             "maxLevel": -1,
-            "weight": 250,
+            "weight": 0,
             "value": {
               "levelChange": 3,
               "abilityKey": "ULTIMATE"
@@ -5901,7 +5840,7 @@
           {
             "minLevel": 0,
             "maxLevel": -1,
-            "weight": 250,
+            "weight": 0,
             "value": {
               "levelChange": 4,
               "abilityKey": "ULTIMATE"
@@ -6080,6 +6019,164 @@
               "min": 0.21,
               "max": 0.5,
               "step": 0.01
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:cloud_mana",
+        "group": "ModCloudMana",
+        "identifier": "the_vault:u_cloud_mana",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 500,
+            "value": {
+              "min": 1,
+              "max": 4,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:crystal_edge",
+        "group": "ModCrystalEdge",
+        "identifier": "the_vault:u_crystal_edge",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 500,
+            "value": {
+              "min": 0.2,
+              "max": 0.5,
+              "step": 0.01
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:overflowing_heart",
+        "group": "ModOverflowingHeart",
+        "identifier": "the_vault:u_overflowing_heart",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 500,
+            "value": {
+              "min": 0.15,
+              "max": 0.25,
+              "step": 0.01
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:shackles",
+        "group": "ModShackles",
+        "identifier": "the_vault:u_shackles",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 500,
+            "value": {
+              "min": 1,
+              "max": 4,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:war_mark",
+        "group": "ModWarMark",
+        "identifier": "the_vault:u_war_mark",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 500,
+            "value": {
+              "min": 1,
+              "max": 3,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:sticky_honey",
+        "group": "ModStickyHoney",
+        "identifier": "the_vault:u_sticky_honey",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 500,
+            "value": {
+              "flag": true
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:pacifist",
+        "group": "ModPacifist",
+        "identifier": "the_vault:u_pacifist",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 500,
+            "value": {
+              "min": 0.15,
+              "max": 0.3,
+              "step": 0.01
+            }
+          }
+        ]
+      },
+      {
+        "attribute": "the_vault:pox",
+        "group": "ModPox",
+        "identifier": "the_vault:u_pox",
+        "tags": [
+          "noImbuement"
+        ],
+        "tiers": [
+          {
+            "minLevel": 0,
+            "maxLevel": -1,
+            "weight": 500,
+            "value": {
+              "min": 4,
+              "max": 8,
+              "step": 1
             }
           }
         ]

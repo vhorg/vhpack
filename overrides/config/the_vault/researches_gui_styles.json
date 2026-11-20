@@ -1,17 +1,5 @@
 {
   "styles": {
-    "Colossal Chests": {
-      "x": 10,
-      "y": 0,
-      "frameType": "RECTANGULAR",
-      "icon": "the_vault:gui/researches/colossal_chest"
-    },
-    "Simple Storage Network": {
-      "x": 60,
-      "y": 0,
-      "frameType": "RECTANGULAR",
-      "icon": "the_vault:gui/researches/simple_storage_network"
-    },
     "Refined Storage": {
       "x": 60,
       "y": 40,
@@ -24,72 +12,17 @@
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/researches/applied_energistics"
     },
-    "Drawers": {
-      "x": 110,
-      "y": 0,
-      "frameType": "RECTANGULAR",
-      "icon": "the_vault:gui/researches/drawers"
-    },
     "Mekanism QIO": {
       "x": 10,
       "y": 40,
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/researches/mekanism_qio"
     },
-    
-    "Stack Upgrading": {
-      "x": 200,
-      "y": -40,
-      "frameType": "RECTANGULAR",
-      "icon": "the_vault:gui/researches/stackupgrading"
-    },
-    "Auto Refill": {
-      "x": 250,
-      "y": -40,
-      "frameType": "RECTANGULAR",
-      "icon": "the_vault:gui/researches/autorefill"
-    },
-    "Auto Feeding": {
-      "x": 300,
-      "y": -40,
-      "frameType": "RECTANGULAR",
-      "icon": "the_vault:gui/researches/autofeeding"
-    },
-    "Double Pouches": {
-      "x": 200,
-      "y": 0,
-      "frameType": "RECTANGULAR",
-      "icon": "the_vault:gui/researches/double_pouches"
-    },
-    "Belts": {
-      "x": 250,
-      "y": 0,
-      "frameType": "RECTANGULAR",
-      "icon": "the_vault:gui/researches/belts"
-    },
-    "Backpacks": {
-      "x": 300,
-      "y": 0,
-      "frameType": "RECTANGULAR",
-      "icon": "the_vault:gui/researches/backpacks"
-    },
-    "Big Backpacks": {
-      "x": 200,
-      "y": 40,
-      "frameType": "RECTANGULAR",
-      "icon": "the_vault:gui/researches/big_backpacks"
-    },
     "Soul Harvester": {
       "x": 250,
       "y": 40,
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/researches/soul_harvester"
-    },
-    "Junk Management": {
-      "x": 300,
-      "y": 40,
-      "frameType": "RECTANGULAR",
-      "icon": "the_vault:gui/researches/vault_looter"
     },
     "Botania": {
       "x": 200,
@@ -157,7 +90,7 @@
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/researches/markers"
     },
-    "Augment Station": {
+    "Augment Crafting": {
       "x": 465,
       "y": 320,
       "frameType": "RECTANGULAR",
@@ -180,18 +113,6 @@
       "y": 120,
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/researches/building_gadgets"
-    },
-    "Laser Bridges": {
-      "x": 10,
-      "y": 160,
-      "frameType": "RECTANGULAR",
-      "icon": "the_vault:gui/researches/laser_bridges"
-    },
-    "Weirding Gadgets": {
-      "x": 60,
-      "y": 120,
-      "frameType": "RECTANGULAR",
-      "icon": "the_vault:gui/researches/weirding_gadgets"
     },
     "Mining Gadgets": {
       "x": 110,
@@ -307,12 +228,6 @@
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/researches/modular_routers"
     },
-    "Pipez": {
-      "x": 110,
-      "y": 240,
-      "frameType": "RECTANGULAR",
-      "icon": "the_vault:gui/researches/pretty_pipes"
-    },
     "Iron Furnaces": {
       "x": 10,
       "y": 280,
@@ -348,6 +263,90 @@
       "y": 320,
       "frameType": "RECTANGULAR",
       "icon": "the_vault:gui/researches/vault_decks"
+    },
+    "Colossal Chests": {
+      "x": 10,
+      "y": 0,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/colossal_chest"
+    },
+    "Simple Storage Network": {
+      "x": 60,
+      "y": 0,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/simple_storage_network"
+    },
+    "Drawers": {
+      "x": 110,
+      "y": 0,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/drawers"
+    },
+    "Stack Upgrading": {
+      "x": 200,
+      "y": -40,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/stackupgrading"
+    },
+    "Auto Refill": {
+      "x": 250,
+      "y": -40,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/autorefill"
+    },
+    "Auto Feeding": {
+      "x": 300,
+      "y": -40,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/autofeeding"
+    },
+    "Double Pouches": {
+      "x": 200,
+      "y": 0,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/double_pouches"
+    },
+    "Belts": {
+      "x": 250,
+      "y": 0,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/belts"
+    },
+    "Backpacks": {
+      "x": 300,
+      "y": 0,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/backpacks"
+    },
+    "Big Backpacks": {
+      "x": 200,
+      "y": 40,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/big_backpacks"
+    },
+    "Junk Management": {
+      "x": 300,
+      "y": 40,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/vault_looter"
+    },
+    "Laser Bridges": {
+      "x": 10,
+      "y": 160,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/laser_bridges"
+    },
+    "Weirding Gadgets": {
+      "x": 60,
+      "y": 120,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/weirding_gadgets"
+    },
+    "Pipez": {
+      "x": 110,
+      "y": 240,
+      "frameType": "RECTANGULAR",
+      "icon": "the_vault:gui/researches/pretty_pipes"
     }
   }
 }
