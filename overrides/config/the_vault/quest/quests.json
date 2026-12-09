@@ -252,6 +252,10 @@
             "color": "$questHighlight"
           },
           {
+            "text": ". Throw the items it asks for onto it, or right click it with an empty hand to feed it from your inventory. Blocks count too: a Copper Block is 9 Copper Ingots. Hold Shift to see the item names. When every pillar is done, give it a redstone signal.",
+            "color": "$text"
+          },
+          {
             "text": "\n\nAcquire a Vault Altar",
             "color": "$questHighlight"
           }
@@ -290,7 +294,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": "! Every recipe is different and the amount of required ingredients will slowly scale up as you craft more crystals.\n\nUsing a ",
+            "text": "! Place a ",
             "color": "$text"
           },
           {
@@ -298,7 +302,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " on a ",
+            "text": " on your ",
             "color": "$text"
           },
           {
@@ -306,7 +310,147 @@
             "color": "$questHighlight"
           },
           {
-            "text": " will identify the items required to complete the crystal recipe. You can submit items to the altar by throwing them out of your inventory near the altar. Once the altar recipe is finished, applying a redstone signal completes the crafting process.\n\nIf you struggle to tell what an item is you can crouch to view its name.",
+            "text": " and every pillar asks for one item. A Vault Crystal only ever asks for these:\n\n",
+            "color": "$text"
+          },
+          {
+            "text": "Stone",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " or ",
+            "color": "$text"
+          },
+          {
+            "text": "Cobblestone",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ", ",
+            "color": "$text"
+          },
+          {
+            "text": "Deepslate",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " or ",
+            "color": "$text"
+          },
+          {
+            "text": "Cobbled Deepslate",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ", ",
+            "color": "$text"
+          },
+          {
+            "text": "Diorite",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ", ",
+            "color": "$text"
+          },
+          {
+            "text": "Andesite",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " or ",
+            "color": "$text"
+          },
+          {
+            "text": "Granite",
+            "color": "$questHighlight"
+          },
+          {
+            "text": "\n",
+            "color": "$text"
+          },
+          {
+            "text": "Coal",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " or ",
+            "color": "$text"
+          },
+          {
+            "text": "Charcoal",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ", ",
+            "color": "$text"
+          },
+          {
+            "text": "Iron Ingots",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ", ",
+            "color": "$text"
+          },
+          {
+            "text": "Copper Ingots",
+            "color": "$questHighlight"
+          },
+          {
+            "text": "\n",
+            "color": "$text"
+          },
+          {
+            "text": "From Vault Level 10: ",
+            "color": "$text"
+          },
+          {
+            "text": "Raw Porkchop",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ", ",
+            "color": "$text"
+          },
+          {
+            "text": "Raw Beef",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " or ",
+            "color": "$text"
+          },
+          {
+            "text": "Raw Chicken",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ", and ",
+            "color": "$text"
+          },
+          {
+            "text": "Wheat",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ", ",
+            "color": "$text"
+          },
+          {
+            "text": "Carrots",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " or ",
+            "color": "$text"
+          },
+          {
+            "text": "Potatoes",
+            "color": "$questHighlight"
+          },
+          {
+            "text": "\n\nThe amounts grow with your Vault Level, so farms for these keep you crafting for good. Throw the items onto the altar or right click it with an empty hand, then give it a redstone signal. Crouch to see the item names.",
             "color": "$text"
           },
           {
@@ -331,6 +475,85 @@
         "goal": "Craft a Vault Crystal.",
         "preview": "items",
         "visualStyle": "none"
+      }
+    },
+    {
+      "type": "checkmark",
+      "id": "exotic_crystals",
+      "name": "Exotic Altar Items",
+      "descriptionData": {
+        "description": [
+          {
+            "text": "From level 20 every pillar of the ",
+            "color": "$text"
+          },
+          {
+            "text": "Vault Altar",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " asks for two items, and you pay only one of them. The gold ",
+            "color": "$text"
+          },
+          {
+            "text": "exotic item",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " gives your crystal 10 more ",
+            "color": "$text"
+          },
+          {
+            "text": "Capacity",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ", room for more catalysts and inscriptions, and 15 more seconds of vault time. The plain item makes a normal crystal.\n\nExotic pillars also improve the vault's ",
+            "color": "$text"
+          },
+          {
+            "text": "bonus modifier",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ". A plain crystal gets one about a third of the time, a crystal with all four exotic items more than half the time, and every exotic pillar moves you closer. Exotic rolls can also give ",
+            "color": "$text"
+          },
+          {
+            "text": "Iridescent",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ", which doubles Prismatic's catalyst fragment bonus, and Champion's Abode stays as rare as before. The table below shows the odds at your level.\n\nThe first item you put on a pillar decides it, so you can mix them. A crystal made with all four exotic items can start a ",
+            "color": "$text"
+          },
+          {
+            "text": "Greed Rush",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ". JEI shows what each pillar can ask for.",
+            "color": "$text"
+          }
+        ]
+      },
+      "icon": "the_vault:gui/quests/crystal",
+      "targetId": "the_vault:any",
+      "targetProgress": 1.0,
+      "unlockedBy": "",
+      "requiredLevel": 20,
+      "reward": {
+        "items": [
+          {
+            "item": "the_vault:vault_rock"
+          }
+        ],
+        "vaultExp": 0
+      },
+      "presentation": {
+        "goal": "Read the lesson and confirm you are ready.",
+        "preview": "exotic_modifiers",
+        "visualStyle": "inline"
       }
     },
     {
@@ -1388,6 +1611,60 @@
       "requiredLevel": 5
     },
     {
+      "type": "level_up",
+      "id": "reach_level_50",
+      "name": "Forgetting Expertises",
+      "descriptionData": {
+        "description": [
+          {
+            "text": "Reaching ",
+            "color": "$text"
+          },
+          {
+            "text": "level 50",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " gives you a free ",
+            "color": "$text"
+          },
+          {
+            "text": "Neuralizer",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ". Using it forgets all your ",
+            "color": "$text"
+          },
+          {
+            "text": "Expertises",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " and gives every Expertise Point back, so you can choose them again.\n\nKeep it for the day your build changes direction.",
+            "color": "$text"
+          }
+        ]
+      },
+      "icon": "the_vault:gui/quests/level50",
+      "targetId": "the_vault:50",
+      "targetProgress": 1.0,
+      "unlockedBy": "",
+      "reward": {
+        "items": [
+          {
+            "item": "the_vault:neuralizer"
+          }
+        ],
+        "vaultExp": 0
+      },
+      "presentation": {
+        "goal": "Reach level 50.",
+        "preview": "items",
+        "visualStyle": "none"
+      }
+    },
+    {
       "type": "checkmark",
       "id": "vault_objectives",
       "name": "Vault Objectives",
@@ -1560,7 +1837,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " turns unwanted equipment into useful scrap. Recycle something you no longer need.\n\nIts Scrap in Vaults filter can scrap selected drops automatically. Choose rarity and legendary categories carefully; uniques are excluded. Leave every box off if you prefer to inspect your drops yourself.",
+            "text": " turns unwanted equipment into useful scrap. Recycle something you no longer need.\n\nIts Scrap in Vaults filter can scrap selected drops automatically. Choose rarity and legendary categories carefully; uniques are excluded. Leave every box off if you prefer to inspect your drops yourself.\n\nCan be powered with FE to recycle almost instantly, requires 50 FE/t.",
             "color": "$text"
           }
         ]
@@ -4502,27 +4779,27 @@
     {
       "type": "checkmark",
       "id": "card_system",
-      "name": "Card System",
+      "name": "Card Forging",
       "descriptionData": {
         "description": [
           {
-            "text": "Cards add stats and abilities through an equipped deck. Your ",
+            "text": "The ",
             "color": "$text"
           },
           {
-            "text": "Card Binder",
+            "text": "Card Forge",
             "color": "$questHighlight"
           },
           {
-            "text": " stores cards, builds decks, marks cards, juices unwanted cards and upgrades tiered ones.\n\nThe ",
+            "text": " turns ",
             "color": "$text"
           },
           {
-            "text": "Deck Station",
+            "text": "Card Juice",
             "color": "$questHighlight"
           },
           {
-            "text": " makes decks and cores. Equip your finished deck in the dedicated ",
+            "text": " into cards. Pick a stat, an ability or a resource card and press Forge: three cards flip up, each in its own colour. Keep one, or juice all three back.\n\nThe Decks tab makes decks for free, in four shapes. Make one for every build you play. Wear one in your ",
             "color": "$text"
           },
           {
@@ -4530,7 +4807,15 @@
             "color": "$questHighlight"
           },
           {
-            "text": " slot.",
+            "text": " slot and build it in any ",
+            "color": "$text"
+          },
+          {
+            "text": "Card Binder",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ".",
             "color": "$text"
           }
         ]
@@ -4554,7 +4839,7 @@
         "visualStyle": "item",
         "items": [
           {
-            "item": "the_vault:booster_pack",
+            "item": "the_vault:card_juice",
             "amount": 1
           },
           {
@@ -4583,7 +4868,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " to reveal its cards. Different card types do different jobs, so inspect their text and arrows before placing them.\n\nUse the ",
+            "text": " to pick one of its cards. Stat cards are priced against gear, ability cards lift a whole ability, resource cards pay out at the end of a vault.\n\nKeep the cards you want in your ",
             "color": "$text"
           },
           {
@@ -4591,7 +4876,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " to arrange your cards. Its highlights and stat panel show which relationships work. Tiered cards are upgraded in the Binder with ",
+            "text": ". Tiered cards are upgraded there with ",
             "color": "$text"
           },
           {
@@ -4643,27 +4928,35 @@
     {
       "type": "collection",
       "id": "decks",
-      "name": "Decks",
+      "name": "Deck",
       "descriptionData": {
         "description": [
           {
-            "text": "Build a deck in the ",
+            "text": "Your deck is your seventh gear piece. Each row is one line: the first card in a row decides its stat or ability, and each of them only gets one row. Resource cards share rows freely, in as many rows as you like. Four ",
             "color": "$text"
           },
           {
-            "text": "Card Binder",
+            "text": "Tier 5",
             "color": "$questHighlight"
           },
           {
-            "text": ", then equip it in your ",
+            "text": " cards in a fully linked row beat the best normal roll gear has for that stat, and the numbers grow with your level.\n\n",
             "color": "$text"
           },
           {
-            "text": "Card Deck",
+            "text": "Foil",
             "color": "$questHighlight"
           },
           {
-            "text": " slot. Each deck has its own layout and core sockets.\n\nUse hover highlights and the stat panel to understand what each card contributes. An arrow needs a matching target, not just a filled neighbouring slot.",
+            "text": " cards give 10% more. ",
+            "color": "$text"
+          },
+          {
+            "text": "Linked",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " cards add a little for every matching card in the right spot, up to 30%. Rainbow links count each different colour next to them instead, up to 52%. Every resource card keeps its own task.",
             "color": "$text"
           }
         ]
@@ -4697,11 +4990,51 @@
     {
       "type": "collection",
       "id": "cores",
-      "name": "Deck Cores",
+      "name": "Core",
       "descriptionData": {
         "description": [
           {
-            "text": "Cores fit into a deck’s core sockets and improve its strength or rules. Read each core and check the deck’s stat panel.\n\nCore bonuses add together. Choose the combination that supports your cards and build.",
+            "text": "A ",
+            "color": "$text"
+          },
+          {
+            "text": "Core",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " goes in your deck's Core slot. Each line makes one stat row ",
+            "color": "$text"
+          },
+          {
+            "text": "Greater",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " or ",
+            "color": "$text"
+          },
+          {
+            "text": "Legendary",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ", as big as that line gets on gear, once its requirement is met.\n\nGreed Cores carry two or three lines, and at least one of them is Legendary. ",
+            "color": "$text"
+          },
+          {
+            "text": "Harvest",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " and ",
+            "color": "$text"
+          },
+          {
+            "text": "Bounty",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " Cores work on your Resource cards instead.",
             "color": "$text"
           }
         ]
@@ -4720,7 +5053,7 @@
         "vaultExp": 0
       },
       "presentation": {
-        "goal": "Obtain a Deck Core.",
+        "goal": "Obtain a Core.",
         "preview": "cards",
         "visualStyle": "none"
       }
@@ -5277,7 +5610,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": ".\n\nFinally, once a gear piece is sealed you can not modify it further.\n\n",
+            "text": ".\n\nOnce sealed, you can keep working the rest of the piece in the Artisan Station. Only the sealed modifier stays locked, and sealing again rerolls it.\n\n",
             "color": "$text"
           },
           {
@@ -6440,87 +6773,6 @@
       }
     },
     {
-      "id": "greedy_cards",
-      "icon": "the_vault:gui/quests/booster",
-      "type": "task",
-      "targetId": "the_vault:any",
-      "targetProgress": 1,
-      "reward": {
-        "items": [
-          {
-            "item": "the_vault:card_juice",
-            "amount": 4
-          }
-        ],
-        "vaultExp": 0
-      },
-      "tasks": [
-        {
-          "id": "deck",
-          "type": "player_activity",
-          "children": [],
-          "operating": false,
-          "counter": {
-            "type": "target",
-            "variables": {},
-            "target": {
-              "type": "constant",
-              "count": 1
-            },
-            "predicate": "GREATER_OR_EQUAL_TO"
-          },
-          "action": "inspect_greedy_deck"
-        }
-      ],
-      "unlockedBy": "",
-      "name": "Greedy Cards: aim the arrow",
-      "descriptionData": {
-        "description": [
-          {
-            "text": "Place a ",
-            "color": "$text"
-          },
-          {
-            "text": "Greedy Card",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " so its arrow points at a qualifying card. Use the Binder's highlights and Shift tooltip to inspect what it contributes.\n\n",
-            "color": "$text"
-          },
-          {
-            "text": "Greedy Cards",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " grow using your highest unlocked ",
-            "color": "$text"
-          },
-          {
-            "text": "Greed Tier",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ", even when you select a lower tier for a run. Their bonuses add together. ",
-            "color": "$text"
-          },
-          {
-            "text": "Card Juice",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " cannot upgrade them.",
-            "color": "$text"
-          }
-        ]
-      },
-      "presentation": {
-        "goal": "Place a Greedy Card so it boosts a matching card and inspect the stat change.",
-        "preview": "cards",
-        "visualStyle": "none"
-      }
-    },
-    {
       "id": "greed_loot",
       "icon": "the_vault:gui/quests/lesser_deck_core",
       "type": "checkmark",
@@ -6672,7 +6924,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " on the ",
+            "text": " made with all four exotic altar items on the ",
             "color": "$text"
           },
           {
@@ -7084,9 +7336,153 @@
         "preview": "items",
         "visualStyle": "none"
       }
+    },
+    {
+      "type": "checkmark",
+      "id": "echoed_ender",
+      "name": "Rerolling Altar Recipes",
+      "descriptionData": {
+        "description": [
+          {
+            "text": "An ",
+            "color": "$text"
+          },
+          {
+            "text": "Echoed Ender",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " rerolls one pillar of your ",
+            "color": "$text"
+          },
+          {
+            "text": "Vault Altar",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " recipe. Hold it, look at the pillar you want gone and right click. That pillar rolls a new item and keeps its progress, so a pillar that was half done stays half done.\n\nCraft one from an ",
+            "color": "$text"
+          },
+          {
+            "text": "Eye of Ender",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " and an ",
+            "color": "$text"
+          },
+          {
+            "text": "Echo Gem",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ", or find one on Champions, in Treasure Rooms and at the Black Market. Here's one to try.",
+            "color": "$text"
+          }
+        ]
+      },
+      "icon": "the_vault:gui/quests/echoed_ender",
+      "targetId": "the_vault:none",
+      "targetProgress": 1.0,
+      "unlockedBy": "",
+      "reward": {
+        "items": [
+          {
+            "item": "the_vault:echoed_ender",
+            "amount": 1
+          }
+        ],
+        "vaultExp": 0
+      },
+      "presentation": {
+        "goal": "Read the lesson and confirm you are ready.",
+        "preview": "items",
+        "visualStyle": "none"
+      }
     }
   ],
   "legacyQuests": [
+    {
+      "id": "greedy_cards",
+      "icon": "the_vault:gui/quests/booster",
+      "type": "task",
+      "targetId": "the_vault:any",
+      "targetProgress": 1,
+      "reward": {
+        "items": [
+          {
+            "item": "the_vault:card_juice",
+            "amount": 4
+          }
+        ],
+        "vaultExp": 0
+      },
+      "tasks": [
+        {
+          "id": "deck",
+          "type": "player_activity",
+          "children": [],
+          "operating": false,
+          "counter": {
+            "type": "target",
+            "variables": {},
+            "target": {
+              "type": "constant",
+              "count": 1
+            },
+            "predicate": "GREATER_OR_EQUAL_TO"
+          },
+          "action": "inspect_greedy_deck"
+        }
+      ],
+      "unlockedBy": "",
+      "name": "Greedy Cards: aim the arrow",
+      "descriptionData": {
+        "description": [
+          {
+            "text": "Place a ",
+            "color": "$text"
+          },
+          {
+            "text": "Greedy Card",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " so its arrow points at a qualifying card. Use the Binder's highlights and Shift tooltip to inspect what it contributes.\n\n",
+            "color": "$text"
+          },
+          {
+            "text": "Greedy Cards",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " grow using your highest unlocked ",
+            "color": "$text"
+          },
+          {
+            "text": "Greed Tier",
+            "color": "$questHighlight"
+          },
+          {
+            "text": ", even when you select a lower tier for a run. Their bonuses add together. ",
+            "color": "$text"
+          },
+          {
+            "text": "Card Juice",
+            "color": "$questHighlight"
+          },
+          {
+            "text": " cannot upgrade them.",
+            "color": "$text"
+          }
+        ]
+      },
+      "presentation": {
+        "goal": "Place a Greedy Card so it boosts a matching card and inspect the stat change.",
+        "preview": "cards",
+        "visualStyle": "none"
+      }
+    },
     {
       "type": "collection",
       "id": "coin_pouch",
@@ -8273,60 +8669,6 @@
     },
     {
       "type": "level_up",
-      "id": "reach_level_50",
-      "name": "Forgetting Expertises",
-      "descriptionData": {
-        "description": [
-          {
-            "text": "At ",
-            "color": "$text"
-          },
-          {
-            "text": "level 50",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ", cards and ",
-            "color": "$text"
-          },
-          {
-            "text": "Ascension",
-            "color": "$questHighlight"
-          },
-          {
-            "text": " become new ways to develop your character. Build a deck, explore its relationships and inspect the ",
-            "color": "$text"
-          },
-          {
-            "text": "Ascension Forge",
-            "color": "$questHighlight"
-          },
-          {
-            "text": ".\n\nThese systems offer different goals. Continue the level journey while you learn them at your own pace.",
-            "color": "$text"
-          }
-        ]
-      },
-      "icon": "the_vault:gui/quests/level50",
-      "targetId": "the_vault:50",
-      "targetProgress": 1.0,
-      "unlockedBy": "",
-      "reward": {
-        "items": [
-          {
-            "item": "the_vault:neuralizer"
-          }
-        ],
-        "vaultExp": 0
-      },
-      "presentation": {
-        "goal": "Reach level 50.",
-        "preview": "items",
-        "visualStyle": "none"
-      }
-    },
-    {
-      "type": "level_up",
       "id": "reach_level_100",
       "name": "Level 100: the next chapter",
       "descriptionData": {
@@ -8791,6 +9133,7 @@
           "title": "Gear & Crafting",
           "quests": [
             "expertises",
+            "reach_level_50",
             "vault_objectives",
             "identification_stand",
             "craft_recycler",
@@ -8852,7 +9195,9 @@
             "crystal_objectives",
             "apply_catalyst",
             "inscription_table",
-            "crystal_augments"
+            "crystal_augments",
+            "exotic_crystals",
+            "echoed_ender"
           ]
         },
         {
@@ -9011,7 +9356,6 @@
           "id": "late_builds",
           "title": "Deeper Builds",
           "quests": [
-            "greedy_cards",
             "greed_loot"
           ]
         },

@@ -8,16 +8,16 @@ var mobs = [
     "red"
 ];
 
-craftingTable.addShaped("cage_piece", <item:ispawner:cage_piece>, [
-    [<item:ispawner:cage_dust>, <item:ispawner:cage_dust>, <item:ispawner:cage_dust>],
-    [<item:ispawner:cage_dust>, <item:the_vault:black_chromatic_steel_ingot>, <item:ispawner:cage_dust>],
-    [<item:ispawner:cage_dust>, <item:ispawner:cage_dust>, <item:ispawner:cage_dust>]
+craftingTable.addShaped("cage_piece", <item:the_vault:cage_piece>, [
+    [<item:the_vault:cage_dust>, <item:the_vault:cage_dust>, <item:the_vault:cage_dust>],
+    [<item:the_vault:cage_dust>, <item:the_vault:black_chromatic_steel_ingot>, <item:the_vault:cage_dust>],
+    [<item:the_vault:cage_dust>, <item:the_vault:cage_dust>, <item:the_vault:cage_dust>]
 ]);
 
-craftingTable.addShaped("survival_spawner", <item:ispawner:survival_spawner>, [
-    [<item:the_vault:black_chromatic_steel_ingot>, <item:ispawner:cage_piece>, <item:the_vault:black_chromatic_steel_ingot>],
-    [<item:ispawner:cage_piece>, <item:the_vault:echo_pog>, <item:ispawner:cage_piece>],
-    [<item:the_vault:black_chromatic_steel_ingot>, <item:ispawner:cage_piece>, <item:the_vault:black_chromatic_steel_ingot>]
+craftingTable.addShaped("survival_spawner", <item:the_vault:survival_spawner>, [
+    [<item:the_vault:black_chromatic_steel_ingot>, <item:the_vault:cage_piece>, <item:the_vault:black_chromatic_steel_ingot>],
+    [<item:the_vault:cage_piece>, <item:the_vault:echo_pog>, <item:the_vault:cage_piece>],
+    [<item:the_vault:black_chromatic_steel_ingot>, <item:the_vault:cage_piece>, <item:the_vault:black_chromatic_steel_ingot>]
 ]);
 
 craftingTable.addShaped("cagerium_cage", <item:cagerium:cage>, [

@@ -60,9 +60,19 @@ for gemId, gemName in gems {
 ]);
 }
 
-<recipetype:thermal:pulverizer>.addRecipe("ore_to_dust", [<item:the_vault:chromatic_iron_dust> *4 % -100], <item:the_vault:chromatic_iron_ore>, 3, 4000);
+<recipetype:thermal:pulverizer>.addRecipe("ore_to_dust", [<item:the_vault:chromatic_iron_dust> *2 % -100], <item:the_vault:chromatic_iron_ore>, 3, 4000);
 <recipetype:thermal:pulverizer>.addRecipe("raw_to_dust", [<item:the_vault:chromatic_iron_dust> *2 % -100], <item:the_vault:raw_chromatic_iron>, 3, 4000);
 <recipetype:thermal:pulverizer>.addRecipe("ingot_to_dust", [<item:the_vault:chromatic_iron_dust> *1 % -100], <item:the_vault:chromatic_iron_ingot>, 3, 2000);
+
+val pulverizedVaultGemOres = ["alexandrite", "ashium", "benitoite", "black_opal", "bomignite", "gorginite", "iskallium", "larimar", "painite", "petzanite", "sparkletine", "tubium", "upaline", "xenium"];
+
+for gemName in pulverizedVaultGemOres {
+    <recipetype:thermal:pulverizer>.addRecipe("pulverizing_vault_gem_ore_" + gemName, [<item:the_vault:gem_${gemName}> * 2 % -100], <item:the_vault:ore_${gemName}>, 0, 4000);
+}
+
+<recipetype:thermal:smelter>.addRecipe("black_chromatic_steel_smelting", [<item:the_vault:black_chromatic_steel_ingot> % -100], [<item:the_vault:chromatic_steel_ingot> * 7, <item:the_vault:perfect_black_opal>], 0, 16000);
+
+<recipetype:thermal:smelter>.addRecipe("vaulterite_ingot_smelting", [<item:the_vault:vaulterite_ingot> * 2 % -100], [<item:the_vault:gem_painite> * 3, <item:the_vault:vault_scrap> * 7], 0, 8000);
 
 <recipetype:thermal:pulverizer>.addRecipe("vaultstone_to_rock", [<item:the_vault:vault_cobblestone> % 100, <item:the_vault:vault_rock> % 12], <item:the_vault:vault_stone>, 3, 2000);
 

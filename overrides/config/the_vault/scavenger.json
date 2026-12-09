@@ -1861,6 +1861,28 @@
         },
         "crateLootTable": "the_vault:base_crate_8_50"
       }
+    ],
+    "the_vault:greed_scavenger": [
+      {
+        "level": 0,
+        "goalCount": {
+          "type": "uniform",
+          "min": 3,
+          "max": 3
+        },
+        "itemCount": {
+          "type": "uniform",
+          "min": 4,
+          "max": 6
+        },
+        "display": {
+          "displayName": "Greed Rush",
+          "shouldDisplay": false
+        },
+        "excludedTaskTypes": [
+          "ore"
+        ]
+      }
     ]
   }
 }

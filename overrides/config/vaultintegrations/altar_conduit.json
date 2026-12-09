@@ -1,5 +1,4 @@
 {
-  "requireAEChannel": true,
-  "rfUsagePerTick": 250.0,
-  "maxDistance": 32.0
+  "checkIntervalTicks": 40,
+  "deliveryTicks": 50
 }

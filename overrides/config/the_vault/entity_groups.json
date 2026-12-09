@@ -329,7 +329,9 @@
       "minecraft:vex",
       "minecraft:pillager",
       "minecraft:evoker",
-      "the_vault:healer"
+      "the_vault:healer",
+      "minecraft:illusioner",
+      "the_vault:grenadier"
     ],
     "the_vault:guardians": [
       "the_vault:bruiser_guardian",

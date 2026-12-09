@@ -31,18 +31,18 @@
       },
       "pool": [
         {
-          "weight": 3600,
+          "weight": 580,
           "item": {
-            "id": "the_vault:booster_pack",
+            "id": "the_vault:deck_socket",
             "count": {
               "type": "constant",
               "count": 1
             },
-            "nbt": "{id:\"the_vault:greed_pack\"}"
+            "nbt": "{Modifier:\"@greed_core\"}"
           }
         },
         {
-          "weight": 6400,
+          "weight": 9420,
           "item": {
             "id": "minecraft:air"
           }

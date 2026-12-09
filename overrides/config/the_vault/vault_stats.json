@@ -187,7 +187,9 @@
 
     "minecraft:vindicator": 44.0,
     "minecraft:evoker": 96.0,
+    "minecraft:illusioner": 96.0,
     "minecraft:pillager": 62.0,
+    "the_vault:grenadier": 62.0,
     "minecraft:ravager": 198.0,
     "minecraft:polar_bear": 141.0,
     "minecraft:magma_cube": 110.0,

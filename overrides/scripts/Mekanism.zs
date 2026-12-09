@@ -30,6 +30,12 @@ furnace.addJsonRecipe("recipe_name", {
 <recipetype:mekanism:enriching>.addRecipe("raw_ore_block_leaves_to_clean_dust", ItemStackIngredient.from(<item:the_vault:raw_chromatic_iron_block>), <item:the_vault:chromatic_iron_dust> *12);
 <recipetype:mekanism:enriching>.addRecipe("ore_to_clean_dust", ItemStackIngredient.from(<item:the_vault:chromatic_iron_ore>), <item:the_vault:chromatic_iron_dust> *2);
 
+val enrichedVaultGemOres = ["alexandrite", "ashium", "benitoite", "black_opal", "bomignite", "gorginite", "iskallium", "larimar", "painite", "petzanite", "sparkletine", "tubium", "upaline", "xenium"];
+
+for gemName in enrichedVaultGemOres {
+    <recipetype:mekanism:enriching>.addRecipe("enriching_vault_gem_ore_" + gemName, ItemStackIngredient.from(<item:the_vault:ore_${gemName}>), <item:the_vault:gem_${gemName}> * 2);
+}
+
 <recipetype:mekanism:crushing>.addRecipe("chromatic_clump_to_dirty_dust", ItemStackIngredient.from(<item:the_vault:chromatic_iron_clump>), <item:the_vault:chromatic_iron_dirty_dust>);
 
 <recipetype:mekanism:purifying>.addRecipe("raw_block_to_clump", ItemStackIngredient.from(<item:the_vault:raw_chromatic_iron_block>), GasStackIngredient.from(<gas:mekanism:oxygen>), <item:the_vault:chromatic_iron_clump> *18);
@@ -55,6 +61,8 @@ furnace.addJsonRecipe("recipe_name", {
 <recipetype:mekanism:metallurgic_infusing>.addRecipe("infused_alloy", ItemStackIngredient.from(<item:the_vault:chromatic_iron_ingot>), InfusionStackIngredient.from(<infuse_type:crafttweaker:the_vault_larimar> * 40), <item:mekanism:alloy_infused>);
 
 <recipetype:mekanism:metallurgic_infusing>.addRecipe("atomic_alloy", ItemStackIngredient.from(<item:mekanism:alloy_reinforced>), InfusionStackIngredient.from(<infuse_type:crafttweaker:the_vault_echo> * 25), <item:mekanism:alloy_atomic>);
+
+<recipetype:mekanism:metallurgic_infusing>.addRecipe("echoing_ingot_infusing", ItemStackIngredient.from(<item:the_vault:black_chromatic_steel_ingot>), InfusionStackIngredient.from(<infuse_type:crafttweaker:the_vault_echo> * 450), <item:the_vault:echoing_ingot>);
 
 <recipetype:mekanism:metallurgic_infusing>.addRecipe("basic_circuit", ItemStackIngredient.from(<item:the_vault:chromatic_steel_ingot>), InfusionStackIngredient.from(<infuse_type:crafttweaker:the_vault_larimar> * 160), <item:mekanism:basic_control_circuit>);
 

@@ -1723,7 +1723,6 @@ JEI.hideMod("titanium");
 // Rotten Creatures
 JEI.hideMod("rottencreatures");
 // Ispawners
-JEI.hideIngredient(<item:ispawner:spawn_egg>);
 // AE2
 JEI.hideIngredient(<item:ae2:vibration_chamber>);
 JEI.hideIngredient(<item:ae2:printed_logic_processor>);

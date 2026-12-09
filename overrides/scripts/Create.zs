@@ -9,6 +9,24 @@ for Iskall85's Vaulthunters */
 <recipetype:create:crushing>.addRecipe("chromatic_raw_to_dust", [<item:the_vault:chromatic_iron_dust> *2], <item:the_vault:raw_chromatic_iron>, 350);
 <recipetype:create:crushing>.addRecipe("raw_chromatic_block_to_dust", [<item:the_vault:chromatic_iron_dust> *18], <item:the_vault:raw_chromatic_iron_block>, 2350);
 
+val crushedVaultGemOres = ["alexandrite", "ashium", "benitoite", "black_opal", "bomignite", "gorginite", "iskallium", "larimar", "painite", "petzanite", "sparkletine", "tubium", "upaline", "xenium"];
+
+for gemName in crushedVaultGemOres {
+    <recipetype:create:crushing>.addRecipe("crushing_vault_gem_ore_" + gemName, [<item:the_vault:gem_${gemName}> * 2], <item:the_vault:ore_${gemName}>, 350);
+}
+
+<recipetype:create:mixing>.addRecipe("chromatic_steel_mixing", <constant:create:heat_condition:heated>, [<item:the_vault:chromatic_steel_ingot> * 2], [<item:the_vault:chromatic_iron_ingot> * 10, <item:the_vault:carbon> * 3]);
+
+val mechanicalClusterGems = ["ashium", "bomignite", "gorginite", "iskallium", "petzanite", "sparkletine", "tubium", "upaline", "xenium"];
+
+for gemName in mechanicalClusterGems {
+    val clusterGem = <item:the_vault:gem_${gemName}>;
+    <recipetype:create:mechanical_crafting>.addRecipe("cluster_" + gemName + "_mechanical", <item:the_vault:cluster_${gemName}>, [
+        [clusterGem, clusterGem, clusterGem, clusterGem],
+        [clusterGem, clusterGem, clusterGem, <item:the_vault:perfect_black_opal>]
+    ]);
+}
+
 <recipetype:create:cutting>.addRecipe("crushed", [<item:create:shaft> *2],
 <item:create:andesite_alloy>, 450);
 

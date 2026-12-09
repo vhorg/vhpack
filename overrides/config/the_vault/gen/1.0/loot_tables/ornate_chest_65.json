@@ -96,7 +96,7 @@
           { "weight": 8,
             "pool": [
               {
-                "weight": 24,
+                "weight": 432,
                 "item": {
                   "id": "the_vault:amplifying_focus",
                   "count": {
@@ -107,7 +107,7 @@
                 }
               },
               {
-                "weight": 16,
+                "weight": 288,
                 "item": {
                   "id": "the_vault:nullifying_focus",
                   "count": {
@@ -118,7 +118,7 @@
                 }
               },
               {
-                "weight": 8,
+                "weight": 1,
                 "item": {
                   "id": "the_vault:chaotic_focus",
                   "count": {
@@ -128,8 +128,9 @@
                     }
                 }
               },
+              {"weight": 126, "item": {"id": "minecraft:air", "count": {"type": "uniform", "min": 1, "max": 1}}},
               {
-                "weight": 11,
+                "weight": 198,
                 "item": {
                   "id": "the_vault:ornate_chest_scroll",
                   "count": {

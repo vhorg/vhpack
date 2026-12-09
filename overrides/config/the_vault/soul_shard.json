@@ -299,6 +299,18 @@
             {
                 "value": {
                     "item": {
+                        "ITEM": "the_vault:echoed_ender",
+                        "AMOUNT": 1,
+                        "NBT": "{}"
+                    },
+                    "minPrice": 1800,
+                    "maxPrice": 3000
+                },
+                "weight": 24
+            },
+            {
+                "value": {
+                    "item": {
                         "ITEM": "the_vault:double_cheese_burger",
                         "AMOUNT": 1,
                         "NBT": "{}"
@@ -795,6 +807,18 @@
             {
                 "value": {
                     "item": {
+                        "ITEM": "the_vault:echoed_ender",
+                        "AMOUNT": 1,
+                        "NBT": "{}"
+                    },
+                    "minPrice": 1800,
+                    "maxPrice": 3000
+                },
+                "weight": 24
+            },
+            {
+                "value": {
+                    "item": {
                         "ITEM": "the_vault:crispy_deluxe_cheese_burger",
                         "AMOUNT": 1,
                         "NBT": "{}"
@@ -1012,13 +1036,13 @@
                 "value": {
                     "item": {
                         "ITEM": "the_vault:chaotic_focus",
-                        "AMOUNT": 3,
+                        "AMOUNT": 1,
                         "NBT": "{}"
                     },
-                    "minPrice": 1200,
-                    "maxPrice": 1800
+                    "minPrice": 3900,
+                    "maxPrice": 5700
                 },
-                "weight": 32
+                "weight": 2
             },
             {
                 "value": {
@@ -1471,6 +1495,18 @@
             {
                 "value": {
                     "item": {
+                        "ITEM": "the_vault:echoed_ender",
+                        "AMOUNT": 1,
+                        "NBT": "{}"
+                    },
+                    "minPrice": 1800,
+                    "maxPrice": 3000
+                },
+                "weight": 24
+            },
+            {
+                "value": {
+                    "item": {
                         "ITEM": "the_vault:salty_deluxe_cheese_burger",
                         "AMOUNT": 1,
                         "NBT": "{}"
@@ -1700,13 +1736,13 @@
                 "value": {
                     "item": {
                         "ITEM": "the_vault:chaotic_focus",
-                        "AMOUNT": 3,
+                        "AMOUNT": 1,
                         "NBT": "{}"
                     },
-                    "minPrice": 1200,
-                    "maxPrice": 1800
+                    "minPrice": 3900,
+                    "maxPrice": 5700
                 },
-                "weight": 32
+                "weight": 2
             },
             {
                 "value": {

@@ -35,13 +35,13 @@
     {
       "type": "patchouli:text",
       "title": "Gamerule Commands",
-      "text": "$(li)$(8)$(l)/gamerule$(br)vaultAllowWaypoints$(br)<true/false>$()$(li2)Changes whether Waypoints are allowed to be set in a Vault$()$()$(br2)Possible arguments:$(li)$(c:/gamerule vaultAllowWaypoints true)$(t:Click to execute the command)True$()$(li2)Allows waypoints in Vaults$()$(li)$(c:/gamerule vaultAllowWaypoints false)$(t:Click to execute the command)False$(/c)$(/t) $(8)(Default)$()$(li2)No waypoints in Vaults$()"
+      "text": "$(li)$(8)$(l)/gamerule$(br)vaultAllowXaero$(br)<true/false>$()$(li2)Changes whether Xaero's Minimap and World Map work in Vault Hunters dimensions$()$()$(br2)Possible arguments:$(li)$(c:/gamerule vaultAllowXaero true)$(t:Click to execute the command)True$()$(li2)Xaero works in vaults like anywhere else$()$(li)$(c:/gamerule vaultAllowXaero false)$(t:Click to execute the command)False$(/c)$(/t) $(8)(Default)$()$(li2)Xaero is switched off in vaults$()"
     },
 
     {
       "type": "patchouli:text",
       "title": "Gamerule Commands",
-      "text": "$(li)$(8)$(l)/gamerule$(br)vaultJoinRequireParty$(br)<true/false>$()$(li2)Changes whether players have to be in a party to $(l:the_vault/cooperative_vaults)cooperate$() on a Vault$()$()$(br2)Possible arguments:$(li)$(c:/gamerule vaultAllowWaypoints true)$(t:Click to execute the command)True$()$(li2)Parties are required$()$(li)$(c:/gamerule vaultAllowWaypoints false)$(t:Click to execute the command)False$(/c)$(/t) $(8)(Default)$()$(li2)Parties are not required$()"
+      "text": "$(li)$(8)$(l)/gamerule$(br)vaultJoinRequireParty$(br)<true/false>$()$(li2)Changes whether players have to be in a party to $(l:the_vault/cooperative_vaults)cooperate$() on a Vault$()$()$(br2)Possible arguments:$(li)$(c:/gamerule vaultJoinRequireParty true)$(t:Click to execute the command)True$(/c)$(/t) $(8)(Default)$()$(li2)Parties are required$()$(li)$(c:/gamerule vaultJoinRequireParty false)$(t:Click to execute the command)False$()$(li2)Parties are not required$()"
     }
 
   ]

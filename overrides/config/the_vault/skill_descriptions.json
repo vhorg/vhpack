@@ -319,11 +319,11 @@
         "text": "Unlocks "
       },
       {
-        "text": "iSpawners",
+        "text": "Survival Spawners",
         "color": "yellow"
       },
       {
-        "text": "!\n\niSpawners are quicker than vanilla spawners and can be configured with a mob egg to spawn the mob you want. Mob eggs can be swapped out whenever you want to."
+        "text": "!\n\nSurvival Spawners are quicker than vanilla spawners and spawn the mob of the egg you put in. Swap the egg whenever you like."
       }
     ],
     "Automatic Genius": [
@@ -391,20 +391,73 @@
         "color": "yellow"
       },
       {
-        "text": "!\n\nThe Vault Compass is a powerful navigation tool designed to assist players throughout the vault. Upon unlock, players gain access to a progression system that allows the compass to attune itself to various targets, making exploration more strategic and rewarding."
+        "text": "\n\nWorks in every vault, no item needed. It points at the "
       },
       {
-        "text": "\n\nBy default, the compass still points to the vault's starting portal, but as you progress, you can unlock new targets such as the nearest undiscovered Challenge Room, an uncompleted God Altar, or other special points of interest within the vault."
+        "text": "Vault Exit",
+        "color": "yellow"
       },
       {
-        "text": "\n\nWhile inside a vault, players can change the compass's target at any time, though doing so comes at a cost of "
+        "text": ", "
       },
       {
-        "text": "10% of their maximum health ",
+        "text": "Objective Pillars",
+        "color": "yellow"
+      },
+      {
+        "text": " and "
+      },
+      {
+        "text": "Party Member Spirits",
+        "color": "yellow"
+      },
+      {
+        "text": "\n\nIn a vault your first target pick is free, then switching has a 2 minute cooldown. On Impossible and Fragged each switch costs "
+      },
+      {
+        "text": "10% max health",
         "color": "#FFFFFF"
       },
       {
-        "text": "(similar to the effect of consuming Vault Fruit).\n\nThrough this system, the Vault Compass transforms from a simple navigation tool into a powerful, customizable guide that adapts to each player's goals and exploration style."
+        "text": "\n\n"
+      },
+      {
+        "text": "Lodestone",
+        "color": "yellow"
+      },
+      {
+        "text": " and "
+      },
+      {
+        "text": "Astrolabe",
+        "color": "yellow"
+      },
+      {
+        "text": " add more targets."
+      }
+    ],
+    "Lodestone": [
+      {
+        "text": "Upgrades your "
+      },
+      {
+        "text": "Vault Compass",
+        "color": "yellow"
+      },
+      {
+        "text": "\n\nNew targets: undiscovered Ore Rooms and Challenge Rooms"
+      }
+    ],
+    "Astrolabe": [
+      {
+        "text": "Upgrades your "
+      },
+      {
+        "text": "Vault Compass",
+        "color": "yellow"
+      },
+      {
+        "text": "\n\nNew targets: unopened Dungeon Doors, Treasure Doors and Vendoors, unfinished God Altars, unused Pylons and Companion Eggs"
       }
     ],
     "Map Markers": [
@@ -1493,7 +1546,7 @@
         "color": "yellow"
       },
       {
-        "text": "mod\n\nThis mod has a lot of machinery that are able to help with many different tasks. They all run off of power (FE) and can help produce materials, in mob farms and even with enchanting and disenchanting."
+        "text": "mod\n\nThis mod has a lot of machinery that are able to help with many different tasks. They all run off of power (FE) and can help you produce materials and run mob farms."
       }
     ],
     "Immersive Engineering": [
@@ -13935,29 +13988,6 @@
         "text": " to a Brew\n\n7 charges and 4 effect slots"
       }
     ],
-    "Vault Decks": [
-      {
-        "text": "Unlocks "
-      },
-      {
-        "text": "Advanced decks",
-        "color": "yellow"
-      },
-      {
-        "text": "\n\nThis research grants access to the "
-      },
-      {
-        "text": "Advanced Decks ",
-        "color": "yellow"
-      },
-      {
-        "text": "tab within the Deck Station.\n\nThese decks offer greater flexibility compared to standard decks as they help expand your options when it comes to optimizing different deck builds and card combinations.\n\n"
-      },
-      {
-        "text": "Requires Vault Level 50 to use decks.",
-        "color": "red"
-      }
-    ],
     "Prudent": [
       {
         "text": "Gives you a "
@@ -15435,7 +15465,7 @@
         "color": "yellow"
       },
       {
-        "text": " mod!\n\nThis mod allows you to automate your crystal altar with either Refined Storage or Applied Energistics."
+        "text": " mod!\n\nPlace an Altar Conduit on top of your Vault Altar and link your storage to it with Link Cards: Refined Storage, Applied Energistics, QIO, storage controllers, chests and barrels. It fills the altar for you, and it can take from your Vault Stash too."
       }
     ],
     "Marketer": [
@@ -15877,11 +15907,6 @@
     "GluttonyPower": [
       {
         "text": "Food is eaten instantly and your Vault Potion holds 1 more charge. Toggle it with P."
-      }
-    ],
-    "EnderAnchorPower": [
-      {
-        "text": "Items and orbs inside your magnet's range teleport straight to you. Toggle it with P."
       }
     ],
     "Fruity": [

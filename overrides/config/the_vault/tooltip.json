@@ -114,11 +114,7 @@
     },
     {
       "item": "the_vault:crystal_seal_raid",
-      "value": "Put this Vault Rock on a Vault Altar to create an <#ca0000>Raid Crystal<gray>!"
-    },
-    {
-      "item": "the_vault:crystal_seal_raid_infinite",
-      "value": "Put this Vault Rock on a Vault Altar to create an <#ca0000>Infinite Raid Crystal<gray>!"
+      "value": "Put this Vault Rock on a Vault Altar to create a <#ca0000>Raid Crystal<gray>: hold the arena against the horde, wave after wave!"
     },
     {
       "item": "the_vault:crystal_seal_ordinator_build",
@@ -378,7 +374,11 @@
     },
     {
       "item": "the_vault:vault_rock",
-      "value": "Use in a Vault Altar to turn in to a Vault Crystal"
+      "value": "Use in a Vault Altar to make a Vault Crystal"
+    },
+    {
+      "item": "the_vault:exotic_vault_rock",
+      "value": "Use in a Vault Altar to make a Vault Crystal"
     },
     {
       "item": "the_vault:gem_pog",
@@ -1134,19 +1134,7 @@
     },
     {
       "item": "vaultintegrations:altar_conduit",
-      "value": "Automates the process of completing the Vault Altar"
-    },
-    {
-      "item": "vaultintegrations:speed_enhancement",
-      "value": "Increases the speed of items transported by the Altar Conduit"
-    },
-    {
-      "item": "vaultintegrations:quantity_enhancement",
-      "value": "Increases the quantity of items transported by the Altar Conduit"
-    },
-    {
-      "item": "vaultintegrations:teleport_enhancement",
-      "value": "Teleports items transported by the Altar Conduit"
+      "value": "Fills the Vault Altar below from the storage you link with Link Cards"
     },
     {
       "item": "the_vault:regret_orb",
@@ -1357,10 +1345,6 @@
       "value": "Prevents Vein Miner, all offensive, and some powerup abilities that cause damage."
     },
     {
-      "item": "the_vault:vault_charm_controller",
-      "value": "Allows for the marking of blocks so they aren't picked up within vaults."
-    },
-    {
       "item": "the_vault:neuralizer",
       "value": "Allows for the re-specing of expertise points."
     },
@@ -1390,7 +1374,11 @@
     },
     {
       "item": "the_vault:deck_station",
-      "value": "Craft card decks and cores."
+      "value": "Forge cards for Card Juice: pick a stat, an ability or a resource card, three flip up, keep one.\nMake decks in any of the four shapes, for free."
+    },
+    {
+      "item": "the_vault:reclamation_altar",
+      "value": "Retired. Cores sit in your deck's own Core slot now, so nothing needs pulling out."
     },
     {
       "item": "the_vault:player_customisation_station",

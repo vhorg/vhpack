@@ -1,0 +1,2 @@
+#Skip neighbor updates into chunks that are not ticking
+skipNonTickingChunks = true

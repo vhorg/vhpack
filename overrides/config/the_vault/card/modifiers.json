@@ -88,7 +88,7 @@
           "tier": 5
         }
       ],
-      "maxTier": 1
+      "maxTier": 5
     },
     "apflat": {
       "type": "gear",
@@ -184,43 +184,43 @@
     "cooldown_reduction": {
       "type": "gear",
       "name": {
-        "text": "Cooldown Reduction Card"
+        "text": "Cooldown Speed Card"
       },
       "model": "the_vault:card/icon/cooldown_reduction#inventory",
       "groups": [
         "Utility",
         "Stat"
       ],
-      "attribute": "the_vault:cooldown_reduction",
+      "attribute": "the_vault:cooldown_speed",
       "pool": [
         {
-          "min": 0.005,
-          "max": 0.005,
-          "step": 1,
+          "min": 0.03,
+          "max": 0.03,
+          "step": 0.01,
           "tier": 1
         },
         {
-          "min": 0.01,
-          "max": 0.01,
-          "step": 1,
+          "min": 0.05,
+          "max": 0.05,
+          "step": 0.01,
           "tier": 2
         },
         {
-          "min": 0.015,
-          "max": 0.015,
-          "step": 1,
+          "min": 0.08,
+          "max": 0.08,
+          "step": 0.01,
           "tier": 3
         },
         {
-          "min": 0.02,
-          "max": 0.02,
-          "step": 1,
+          "min": 0.1,
+          "max": 0.1,
+          "step": 0.01,
           "tier": 4
         },
         {
-          "min": 0.025,
-          "max": 0.025,
-          "step": 1,
+          "min": 0.13,
+          "max": 0.13,
+          "step": 0.01,
           "tier": 5
         }
       ],
@@ -640,43 +640,43 @@
     "resistance": {
       "type": "gear",
       "name": {
-        "text": "Resistance Card"
+        "text": "Magic Resistance Card"
       },
       "model": "the_vault:card/icon/resistance#inventory",
       "groups": [
         "Defensive",
         "Stat"
       ],
-      "attribute": "the_vault:resistance",
+      "attribute": "the_vault:magic_resistance",
       "pool": [
         {
-          "min": 0.005,
-          "max": 0.005,
-          "step": 0.001,
+          "min": 1,
+          "max": 1,
+          "step": 1,
           "tier": 1
         },
         {
-          "min": 0.01,
-          "max": 0.01,
-          "step": 0.001,
+          "min": 3,
+          "max": 3,
+          "step": 1,
           "tier": 2
         },
         {
-          "min": 0.015,
-          "max": 0.015,
-          "step": 0.001,
+          "min": 4,
+          "max": 4,
+          "step": 1,
           "tier": 3
         },
         {
-          "min": 0.02,
-          "max": 0.02,
-          "step": 0.001,
+          "min": 6,
+          "max": 6,
+          "step": 1,
           "tier": 4
         },
         {
-          "min": 0.025,
-          "max": 0.025,
-          "step": 0.001,
+          "min": 7,
+          "max": 7,
+          "step": 1,
           "tier": 5
         }
       ],
@@ -995,6 +995,51 @@
         {
           "min": 0.05,
           "max": 0.05,
+          "step": 1,
+          "tier": 5
+        }
+      ],
+      "maxTier": 5
+    },
+    "armor": {
+      "type": "gear",
+      "name": {
+        "text": "Armor Card"
+      },
+      "model": "the_vault:card/icon/armor#inventory",
+      "groups": [
+        "Defensive",
+        "Stat"
+      ],
+      "attribute": "the_vault:armor",
+      "pool": [
+        {
+          "min": 1,
+          "max": 1,
+          "step": 1,
+          "tier": 1
+        },
+        {
+          "min": 2,
+          "max": 2,
+          "step": 1,
+          "tier": 2
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "step": 1,
+          "tier": 3
+        },
+        {
+          "min": 4,
+          "max": 4,
+          "step": 1,
+          "tier": 4
+        },
+        {
+          "min": 5,
+          "max": 5,
           "step": 1,
           "tier": 5
         }
@@ -1365,43 +1410,43 @@
     "amp_cooldown_reduction": {
       "type": "gear",
       "name": {
-        "text": "Evolving Cooldown Reduction Card"
+        "text": "Evolving Cooldown Speed Card"
       },
       "model": "the_vault:card/icon/cooldown_reduction#inventory",
       "groups": [
         "Evolution",
         "Utility"
       ],
-      "attribute": "the_vault:cooldown_reduction",
+      "attribute": "the_vault:cooldown_speed",
       "pool": [
-        {
-          "min": 0.002,
-          "max": 0.002,
-          "step": 1,
-          "tier": 1
-        },
-        {
-          "min": 0.004,
-          "max": 0.004,
-          "step": 1,
-          "tier": 2
-        },
-        {
-          "min": 0.006,
-          "max": 0.006,
-          "step": 1,
-          "tier": 3
-        },
-        {
-          "min": 0.008,
-          "max": 0.008,
-          "step": 1,
-          "tier": 4
-        },
         {
           "min": 0.01,
           "max": 0.01,
-          "step": 1,
+          "step": 0.01,
+          "tier": 1
+        },
+        {
+          "min": 0.02,
+          "max": 0.02,
+          "step": 0.01,
+          "tier": 2
+        },
+        {
+          "min": 0.03,
+          "max": 0.03,
+          "step": 0.01,
+          "tier": 3
+        },
+        {
+          "min": 0.04,
+          "max": 0.04,
+          "step": 0.01,
+          "tier": 4
+        },
+        {
+          "min": 0.05,
+          "max": 0.05,
+          "step": 0.01,
           "tier": 5
         }
       ],
@@ -1815,43 +1860,43 @@
     "amp_resistance": {
       "type": "gear",
       "name": {
-        "text": "Evolving Resistance Card"
+        "text": "Evolving Magic Resistance Card"
       },
       "model": "the_vault:card/icon/resistance#inventory",
       "groups": [
         "Defensive",
         "Evolution"
       ],
-      "attribute": "the_vault:resistance",
+      "attribute": "the_vault:magic_resistance",
       "pool": [
         {
-          "min": 0.0025,
-          "max": 0.0025,
-          "step": 0.001,
+          "min": 1,
+          "max": 1,
+          "step": 1,
           "tier": 1
         },
         {
-          "min": 0.005,
-          "max": 0.005,
-          "step": 0.001,
+          "min": 2,
+          "max": 2,
+          "step": 1,
           "tier": 2
         },
         {
-          "min": 0.0075,
-          "max": 0.0075,
-          "step": 0.001,
+          "min": 2,
+          "max": 2,
+          "step": 1,
           "tier": 3
         },
         {
-          "min": 0.01,
-          "max": 0.01,
-          "step": 0.001,
+          "min": 3,
+          "max": 3,
+          "step": 1,
           "tier": 4
         },
         {
-          "min": 0.0125,
-          "max": 0.0125,
-          "step": 0.001,
+          "min": 4,
+          "max": 4,
+          "step": 1,
           "tier": 5
         }
       ],
@@ -2375,7 +2420,7 @@
     "heal_group": {
       "type": "gear",
       "name": {
-        "text": "Group Heal Card"
+        "text": "Heal Card"
       },
       "model": "the_vault:card/icon/heal_group#inventory",
       "groups": [
@@ -2395,7 +2440,7 @@
     "cleanse": {
       "type": "gear",
       "name": {
-        "text": "Cleanse Card"
+        "text": "Heal Card"
       },
       "model": "the_vault:card/icon/cleanse#inventory",
       "groups": [
@@ -2435,7 +2480,7 @@
     "dash_damage": {
       "type": "gear",
       "name": {
-        "text": "Bullet Card"
+        "text": "Dash Card"
       },
       "model": "the_vault:card/icon/dash_damage#inventory",
       "groups": [
@@ -2455,7 +2500,7 @@
     "dash_warp": {
       "type": "gear",
       "name": {
-        "text": "Warp Card"
+        "text": "Dash Card"
       },
       "model": "the_vault:card/icon/dash_warp#inventory",
       "groups": [
@@ -2495,7 +2540,7 @@
     "nova_dot": {
       "type": "gear",
       "name": {
-        "text": "Poison Nova Card"
+        "text": "Nova Card"
       },
       "model": "the_vault:card/icon/nova_dot#inventory",
       "groups": [
@@ -2515,7 +2560,7 @@
     "nova_slow": {
       "type": "gear",
       "name": {
-        "text": "Frost Nova Card"
+        "text": "Nova Card"
       },
       "model": "the_vault:card/icon/nova_speed#inventory",
       "groups": [
@@ -2555,7 +2600,7 @@
     "mega_jump_break_down": {
       "type": "gear",
       "name": {
-        "text": "Springboard Card"
+        "text": "Mega Jump Card"
       },
       "model": "the_vault:card/icon/mega_jump_springboard#inventory",
       "groups": [
@@ -2575,7 +2620,7 @@
     "mega_jump_hangtime": {
       "type": "gear",
       "name": {
-        "text": "Hangtime Card"
+        "text": "Mega Jump Card"
       },
       "model": "the_vault:card/icon/mega_jump_hangtime#inventory",
       "groups": [
@@ -2615,7 +2660,7 @@
     "rampage_leech": {
       "type": "gear",
       "name": {
-        "text": "Vampiric Card"
+        "text": "Rampage Card"
       },
       "model": "the_vault:card/icon/rampage_leech#inventory",
       "groups": [
@@ -2635,7 +2680,7 @@
     "rampage_chain": {
       "type": "gear",
       "name": {
-        "text": "Rampage Chaining Card"
+        "text": "Rampage Card"
       },
       "model": "the_vault:card/icon/rampage_chain#inventory",
       "groups": [
@@ -2655,7 +2700,7 @@
     "smite": {
       "type": "gear",
       "name": {
-        "text": "Smite"
+        "text": "Smite Card"
       },
       "model": "the_vault:card/icon/smite#inventory",
       "groups": [
@@ -2675,7 +2720,7 @@
     "smite_archon": {
       "type": "gear",
       "name": {
-        "text": "Archon Card"
+        "text": "Smite Card"
       },
       "model": "the_vault:card/icon/smite_archon#inventory",
       "groups": [
@@ -2715,7 +2760,7 @@
     "empower_ice": {
       "type": "gear",
       "name": {
-        "text": "Ice Armour Card"
+        "text": "Empower Card"
       },
       "model": "the_vault:card/icon/empower_ice_armour#inventory",
       "groups": [
@@ -2735,7 +2780,7 @@
     "empower_entropy": {
       "type": "gear",
       "name": {
-        "text": "Entropic Bind Card"
+        "text": "Empower Card"
       },
       "model": "the_vault:card/icon/empower_entropy#inventory",
       "groups": [
@@ -2795,7 +2840,7 @@
     "shield_bash_retribution": {
       "type": "gear",
       "name": {
-        "text": "Shield Bash Retribution Card"
+        "text": "Shield Bash Card"
       },
       "model": "the_vault:card/icon/retribution#inventory",
       "groups": [
@@ -2835,7 +2880,7 @@
     "taunt_repel": {
       "type": "gear",
       "name": {
-        "text": "Fear Card"
+        "text": "Taunt Card"
       },
       "model": "the_vault:card/icon/taunt_repel#inventory",
       "groups": [
@@ -2855,7 +2900,7 @@
     "taunt_decoy": {
       "type": "gear",
       "name": {
-        "text": "Decoy Card"
+        "text": "Taunt Card"
       },
       "model": "the_vault:card/icon/taunt#inventory",
       "groups": [
@@ -2875,7 +2920,7 @@
     "taunt_charm": {
       "type": "gear",
       "name": {
-        "text": "Charm Card"
+        "text": "Taunt Card"
       },
       "model": "the_vault:card/icon/taunt_charm#inventory",
       "groups": [
@@ -2915,7 +2960,7 @@
     "stonefall_snow": {
       "type": "gear",
       "name": {
-        "text": "Hero's Landing Card"
+        "text": "Stonefall Card"
       },
       "model": "the_vault:card/icon/stonefall_snow#inventory",
       "groups": [
@@ -2935,7 +2980,7 @@
     "stonefall_cold": {
       "type": "gear",
       "name": {
-        "text": "Coldsnap Card"
+        "text": "Stonefall Card"
       },
       "model": "the_vault:card/icon/stonefall_cold#inventory",
       "groups": [
@@ -2955,7 +3000,7 @@
     "totem": {
       "type": "gear",
       "name": {
-        "text": "Regeneration Totem Card"
+        "text": "Totem Card"
       },
       "model": "the_vault:card/icon/totem#inventory",
       "groups": [
@@ -2975,7 +3020,7 @@
     "totem_player_damage": {
       "type": "gear",
       "name": {
-        "text": "Wrath Totem Card"
+        "text": "Totem Card"
       },
       "model": "the_vault:card/icon/totem_player_damage#inventory",
       "groups": [
@@ -2995,7 +3040,7 @@
     "totem_mana_regen": {
       "type": "gear",
       "name": {
-        "text": "Spirit Totem Card"
+        "text": "Totem Card"
       },
       "model": "the_vault:card/icon/totem_mana_regen#inventory",
       "groups": [
@@ -3015,7 +3060,7 @@
     "totem_mob_damage": {
       "type": "gear",
       "name": {
-        "text": "Hatred Totem Card"
+        "text": "Totem Card"
       },
       "model": "the_vault:card/icon/totem_mob_damage#inventory",
       "groups": [
@@ -3055,7 +3100,7 @@
     "javelin_piercing": {
       "type": "gear",
       "name": {
-        "text": "Piercing Javelin Card"
+        "text": "Javelin Card"
       },
       "model": "the_vault:card/icon/javelin_piercing#inventory",
       "groups": [
@@ -3075,7 +3120,7 @@
     "javelin_scatter": {
       "type": "gear",
       "name": {
-        "text": "Scatter Javelin Card"
+        "text": "Javelin Card"
       },
       "model": "the_vault:card/icon/javelin_scatter#inventory",
       "groups": [
@@ -3095,7 +3140,7 @@
     "javelin_sight": {
       "type": "gear",
       "name": {
-        "text": "Sight Javelin Card"
+        "text": "Hunter Card"
       },
       "model": "the_vault:card/icon/javelin_sight#inventory",
       "groups": [
@@ -3135,7 +3180,7 @@
     "fireball_volley": {
       "type": "gear",
       "name": {
-        "text": "Fire Volley Card"
+        "text": "Fireball Card"
       },
       "model": "the_vault:card/icon/fireball_volley#inventory",
       "groups": [
@@ -3155,7 +3200,7 @@
     "fireball_fireshot": {
       "type": "gear",
       "name": {
-        "text": "Fireshot Card"
+        "text": "Fireball Card"
       },
       "model": "the_vault:card/icon/fireball_fireshot#inventory",
       "groups": [
@@ -3175,7 +3220,7 @@
     "blizzard": {
       "type": "gear",
       "name": {
-        "text": "Shard Blizzard Card"
+        "text": "Ice Bolt Card"
       },
       "model": "the_vault:card/icon/blizzard_shard#inventory",
       "groups": [
@@ -3235,7 +3280,7 @@
     "battle_cry_spectral_strike": {
       "type": "gear",
       "name": {
-        "text": "Spectral Cry Card"
+        "text": "Battle Cry Card"
       },
       "model": "the_vault:card/icon/battle_cry_spectral_strike#inventory",
       "groups": [
@@ -3255,7 +3300,7 @@
     "battle_cry_lucky_strike": {
       "type": "gear",
       "name": {
-        "text": "Lucky Cry Card"
+        "text": "Battle Cry Card"
       },
       "model": "the_vault:card/icon/battle_cry_lucky_strike#inventory",
       "groups": [
@@ -3295,7 +3340,7 @@
     "ice_blast": {
       "type": "gear",
       "name": {
-        "text": "Glacial Blast Card"
+        "text": "Ice Bolt Card"
       },
       "model": "the_vault:card/icon/ice_blast#inventory",
       "groups": [
@@ -3335,7 +3380,7 @@
     "shell_porcupine": {
       "type": "gear",
       "name": {
-        "text": "Porcupine Card"
+        "text": "Shell Card"
       },
       "model": "the_vault:card/icon/shell_porcupine#inventory",
       "groups": [
@@ -3355,7 +3400,7 @@
     "shell_quill": {
       "type": "gear",
       "name": {
-        "text": "Quill Card"
+        "text": "Shell Card"
       },
       "model": "the_vault:card/icon/shell_quill#inventory",
       "groups": [
@@ -3375,7 +3420,7 @@
     "life_tap": {
       "type": "gear",
       "name": {
-        "text": "Life Tap Card"
+        "text": "Implode Card"
       },
       "model": "the_vault:card/icon/life_tap#inventory",
       "groups": [
@@ -3415,7 +3460,7 @@
     "arcane_rail": {
       "type": "gear",
       "name": {
-        "text": "Arcane Rail Card"
+        "text": "Arcane Card"
       },
       "model": "the_vault:card/icon/arcane_rail#inventory",
       "groups": [
@@ -3455,7 +3500,7 @@
     "landmine": {
       "type": "gear",
       "name": {
-        "text": "Landmine Card"
+        "text": "Earthquake Card"
       },
       "model": "the_vault:card/icon/landmine#inventory",
       "groups": [
@@ -3495,7 +3540,7 @@
     "ball_lightning": {
       "type": "gear",
       "name": {
-        "text": "Ball Lightning Card"
+        "text": "Lightning Strike Card"
       },
       "model": "the_vault:card/icon/ball_lightning#inventory",
       "groups": [
@@ -3535,7 +3580,7 @@
     "toxic_grenade": {
       "type": "gear",
       "name": {
-        "text": "Toxic Vial Card"
+        "text": "Chaos Cube Card"
       },
       "model": "the_vault:card/icon/toxic_grenade#inventory",
       "groups": [
@@ -3555,7 +3600,7 @@
     "mana_barrier": {
       "type": "gear",
       "name": {
-        "text": "Mana Barrier Card"
+        "text": "Mana Shield Card"
       },
       "model": "the_vault:card/icon/mana_barrier#inventory",
       "groups": [
@@ -3595,7 +3640,7 @@
     "vein_miner_durability": {
       "type": "gear",
       "name": {
-        "text": "Finesse Miner Card"
+        "text": "Vein Miner Card"
       },
       "model": "the_vault:card/icon/vein_miner_durability#inventory",
       "groups": [
@@ -3615,7 +3660,7 @@
     "vein_miner_void": {
       "type": "gear",
       "name": {
-        "text": "Void Miner Card"
+        "text": "Vein Miner Card"
       },
       "model": "the_vault:card/icon/vein_miner_void#inventory",
       "groups": [
@@ -4852,7 +4897,7 @@
           }
         }
       ],
-      "task": "@medium",
+      "task": "@hard",
       "count": [
         {
           "tier": 1,
@@ -6373,7 +6418,7 @@
     "sticky_cube": {
       "type": "gear",
       "name": {
-        "text": "Sticky Cube Card"
+        "text": "Chaos Cube Card"
       },
       "model": "the_vault:card/icon/chaos_cube#inventory",
       "groups": [
@@ -6393,7 +6438,7 @@
     "arcane_prism": {
       "type": "gear",
       "name": {
-        "text": "Prism Card"
+        "text": "Arcane Card"
       },
       "model": "the_vault:card/icon/arcane#inventory",
       "groups": [
@@ -6413,7 +6458,7 @@
     "rampage_bloodlust": {
       "type": "gear",
       "name": {
-        "text": "Bloodlust Card"
+        "text": "Rampage Card"
       },
       "model": "the_vault:card/icon/rampage_leech#inventory",
       "groups": [
@@ -6433,7 +6478,7 @@
     "rampage_berserker": {
       "type": "gear",
       "name": {
-        "text": "Berserker Card"
+        "text": "Rampage Card"
       },
       "model": "the_vault:card/icon/rampage#inventory",
       "groups": [
@@ -6453,7 +6498,7 @@
     "rampage_instinct": {
       "type": "gear",
       "name": {
-        "text": "Instinct Card"
+        "text": "Rampage Card"
       },
       "model": "the_vault:card/icon/rampage_chain#inventory",
       "groups": [
@@ -6473,7 +6518,7 @@
     "earthquake_singularity": {
       "type": "gear",
       "name": {
-        "text": "Singularity Card"
+        "text": "Earthquake Card"
       },
       "model": "the_vault:card/icon/earthquake#inventory",
       "groups": [
@@ -6493,7 +6538,7 @@
     "earthquake_tremor": {
       "type": "gear",
       "name": {
-        "text": "Tremor Card"
+        "text": "Earthquake Card"
       },
       "model": "the_vault:card/icon/earthquake#inventory",
       "groups": [
@@ -6533,7 +6578,7 @@
     "shield_bash_earthshatter": {
       "type": "gear",
       "name": {
-        "text": "Bulwark Card"
+        "text": "Shield Bash Card"
       },
       "model": "the_vault:card/icon/shield_bash#inventory",
       "groups": [
@@ -6553,7 +6598,7 @@
     "shield_bash_battering_ram": {
       "type": "gear",
       "name": {
-        "text": "Battering Ram Card"
+        "text": "Shield Bash Card"
       },
       "model": "the_vault:card/icon/shield_bash#inventory",
       "groups": [
@@ -6573,7 +6618,7 @@
     "charged_bolts": {
       "type": "gear",
       "name": {
-        "text": "Charged Bolts Card"
+        "text": "Lightning Strike Card"
       },
       "model": "the_vault:card/icon/chain_lightning#inventory",
       "groups": [
@@ -6593,7 +6638,7 @@
     "smite_blast_wave": {
       "type": "gear",
       "name": {
-        "text": "Blast Wave Card"
+        "text": "Smite Card"
       },
       "model": "the_vault:card/icon/smite_archon#inventory",
       "groups": [
@@ -6609,16 +6654,152 @@
         }
       ],
       "maxTier": 1
+    },
+    "ghost_walk": {
+      "type": "gear",
+      "name": {
+        "text": "Ghost Walk Card"
+      },
+      "model": "the_vault:card/icon/ghost_walk#inventory",
+      "groups": [
+        "Arcane",
+        "Utility"
+      ],
+      "attribute": "the_vault:added_ability_level",
+      "pool": [
+        {
+          "tier": 1,
+          "abilityKey": "Ghost_Walk_Base",
+          "levelChange": 1
+        }
+      ],
+      "maxTier": 1
+    },
+    "spirit_walk": {
+      "type": "gear",
+      "name": {
+        "text": "Ghost Walk Card"
+      },
+      "model": "the_vault:card/icon/spirit_walk#inventory",
+      "groups": [
+        "Arcane",
+        "Utility"
+      ],
+      "attribute": "the_vault:added_ability_level",
+      "pool": [
+        {
+          "tier": 1,
+          "abilityKey": "Ghost_Walk_Spirit",
+          "levelChange": 1
+        }
+      ],
+      "maxTier": 1
+    },
+    "mana_shield": {
+      "type": "gear",
+      "name": {
+        "text": "Mana Shield Card"
+      },
+      "model": "the_vault:card/icon/mana_shield#inventory",
+      "groups": [
+        "Arcane",
+        "Defensive"
+      ],
+      "attribute": "the_vault:added_ability_level",
+      "pool": [
+        {
+          "tier": 1,
+          "abilityKey": "Mana_Shield_Base",
+          "levelChange": 1
+        }
+      ],
+      "maxTier": 1
+    },
+    "meteor_arrow": {
+      "type": "gear",
+      "name": {
+        "text": "Storm Arrow Card"
+      },
+      "model": "the_vault:card/icon/meteor_arrow#inventory",
+      "groups": [
+        "Arcane",
+        "Offensive"
+      ],
+      "attribute": "the_vault:added_ability_level",
+      "pool": [
+        {
+          "tier": 1,
+          "abilityKey": "Storm_Arrow_Meteor",
+          "levelChange": 1
+        }
+      ],
+      "maxTier": 1
+    },
+    "necromancy": {
+      "type": "gear",
+      "name": {
+        "text": "Necromancy Card"
+      },
+      "model": "the_vault:card/icon/necromancy#inventory",
+      "groups": [
+        "Arcane",
+        "Offensive"
+      ],
+      "attribute": "the_vault:added_ability_level",
+      "pool": [
+        {
+          "tier": 1,
+          "abilityKey": "Necromancy_Base",
+          "levelChange": 1
+        }
+      ],
+      "maxTier": 1
+    },
+    "necromancy_archer": {
+      "type": "gear",
+      "name": {
+        "text": "Necromancy Card"
+      },
+      "model": "the_vault:card/icon/necromancy_archer#inventory",
+      "groups": [
+        "Arcane",
+        "Offensive"
+      ],
+      "attribute": "the_vault:added_ability_level",
+      "pool": [
+        {
+          "tier": 1,
+          "abilityKey": "Necromancy_Archer",
+          "levelChange": 1
+        }
+      ],
+      "maxTier": 1
+    },
+    "necromancy_golem": {
+      "type": "gear",
+      "name": {
+        "text": "Necromancy Card"
+      },
+      "model": "the_vault:card/icon/necromancy_golem#inventory",
+      "groups": [
+        "Arcane",
+        "Offensive"
+      ],
+      "attribute": "the_vault:added_ability_level",
+      "pool": [
+        {
+          "tier": 1,
+          "abilityKey": "Necromancy_Golem",
+          "levelChange": 1
+        }
+      ],
+      "maxTier": 1
     }
   },
   "pools": {
     "default": [
       {
         "value": "attack_damage",
-        "weight": 1
-      },
-      {
-        "value": "health_percentile",
         "weight": 1
       },
       {
@@ -6686,19 +6867,11 @@
         "weight": 1
       },
       {
-        "value": "mana_additive_percentile",
-        "weight": 1
-      },
-      {
         "value": "damage_increase",
         "weight": 1
       },
       {
         "value": "ability_power_percent",
-        "weight": 1
-      },
-      {
-        "value": "armor_percent",
         "weight": 1
       },
       {
@@ -6711,6 +6884,14 @@
       },
       {
         "value": "copiously",
+        "weight": 1
+      },
+      {
+        "value": "health",
+        "weight": 1
+      },
+      {
+        "value": "armor",
         "weight": 1
       }
     ],
@@ -7002,6 +7183,34 @@
       {
         "value": "vein_miner_void",
         "weight": 0
+      },
+      {
+        "value": "ghost_walk",
+        "weight": 1
+      },
+      {
+        "value": "spirit_walk",
+        "weight": 1
+      },
+      {
+        "value": "mana_shield",
+        "weight": 1
+      },
+      {
+        "value": "meteor_arrow",
+        "weight": 1
+      },
+      {
+        "value": "necromancy",
+        "weight": 1
+      },
+      {
+        "value": "necromancy_archer",
+        "weight": 1
+      },
+      {
+        "value": "necromancy_golem",
+        "weight": 1
       }
     ],
     "temporal": [
@@ -7117,7 +7326,7 @@
       },
       {
         "value": "resource_focus_chaotic",
-        "weight": 18
+        "weight": 2
       },
       {
         "value": "resource_vault_diamond",

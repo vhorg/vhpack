@@ -15,13 +15,13 @@
           },
           "modelId": "the_vault:deck_cores/lesser_equilibrium_deck_core#inventory",
           "name": "Lesser Equilibrium Core",
-          "colour": 13618375
+          "colour": 16748248
         }
       },
       "type": "stat_efficiency",
       "modelId": "the_vault:deck_cores/equilibrium_deck_core#inventory",
       "name": "Equilibrium Core",
-      "colour": 13618375
+      "colour": 16748248
     },
     "harvest": {
       "modifierValue": {
@@ -38,13 +38,13 @@
           },
           "modelId": "the_vault:deck_cores/lesser_harvest_deck_core#inventory",
           "name": "Lesser Harvest Core",
-          "colour": 13618375
+          "colour": 16748248
         }
       },
       "type": "resource_requirement",
       "modelId": "the_vault:deck_cores/harvest_deck_core#inventory",
       "name": "Harvest Core",
-      "colour": 13618375
+      "colour": 16748248
     },
     "fortune": {
       "modifierValue": {
@@ -61,13 +61,13 @@
           },
           "modelId": "the_vault:deck_cores/lesser_fortune_deck_core#inventory",
           "name": "Lesser Fortune Core",
-          "colour": 13618375
+          "colour": 16748248
         }
       },
       "type": "resource_double",
       "modelId": "the_vault:deck_cores/fortune_deck_core#inventory",
       "name": "Fortune Core",
-      "colour": 13618375
+      "colour": 16748248
     },
     "bounty": {
       "modifierValue": {
@@ -104,13 +104,13 @@
           },
           "modelId": "the_vault:deck_cores/lesser_bounty_deck_core#inventory",
           "name": "Lesser Bounty Core",
-          "colour": 13618375
+          "colour": 16748248
         }
       },
       "type": "bounty",
       "modelId": "the_vault:deck_cores/bounty_deck_core#inventory",
       "name": "Bounty Core",
-      "colour": 13618375
+      "colour": 16748248
     },
     "shiny": {
       "modifierValue": {
@@ -127,7 +127,7 @@
           },
           "modelId": "the_vault:deck_cores/lesser_shiny_deck_core#inventory",
           "name": "Lesser Shiny Core",
-          "colour": 13618375
+          "colour": 16748248
         }
       },
       "requiredGroups": [
@@ -138,7 +138,7 @@
       "type": "global",
       "modelId": "the_vault:deck_cores/shiny_deck_core#inventory",
       "name": "Shiny Core",
-      "colour": 13618375
+      "colour": 16748248
     },
     "steadfast": {
       "modifierValue": {
@@ -155,7 +155,7 @@
           },
           "modelId": "the_vault:deck_cores/lesser_steadfast_deck_core#inventory",
           "name": "Lesser Steadfast Core",
-          "colour": 13618375
+          "colour": 16748248
         }
       },
       "requiredGroups": [
@@ -165,7 +165,7 @@
       "type": "global",
       "modelId": "the_vault:deck_cores/steadfast_deck_core#inventory",
       "name": "Steadfast Core",
-      "colour": 13618375
+      "colour": 16748248
     },
     "crimson": {
       "modifierValue": {
@@ -182,7 +182,7 @@
           },
           "modelId": "the_vault:deck_cores/lesser_crimson_deck_core#inventory",
           "name": "Lesser Crimson Core",
-          "colour": 13618375
+          "colour": 16748248
         }
       },
       "requiredGroups": [],
@@ -192,7 +192,7 @@
       "type": "global",
       "modelId": "the_vault:deck_cores/crimson_deck_core#inventory",
       "name": "Crimson Core",
-      "colour": 13618375
+      "colour": 16748248
     },
     "azure": {
       "modifierValue": {
@@ -209,7 +209,7 @@
           },
           "modelId": "the_vault:deck_cores/lesser_azure_deck_core#inventory",
           "name": "Lesser Azure Core",
-          "colour": 13618375
+          "colour": 16748248
         }
       },
       "requiredGroups": [],
@@ -219,7 +219,7 @@
       "type": "global",
       "modelId": "the_vault:deck_cores/azure_deck_core#inventory",
       "name": "Azure Core",
-      "colour": 13618375
+      "colour": 16748248
     },
     "viridian": {
       "modifierValue": {
@@ -236,7 +236,7 @@
           },
           "modelId": "the_vault:deck_cores/lesser_viridian_deck_core#inventory",
           "name": "Lesser Viridian Core",
-          "colour": 13618375
+          "colour": 16748248
         }
       },
       "requiredGroups": [],
@@ -246,7 +246,7 @@
       "type": "global",
       "modelId": "the_vault:deck_cores/viridian_deck_core#inventory",
       "name": "Viridian Core",
-      "colour": 13618375
+      "colour": 16748248
     },
     "golden": {
       "modifierValue": {
@@ -263,7 +263,7 @@
           },
           "modelId": "the_vault:deck_cores/lesser_golden_deck_core#inventory",
           "name": "Lesser Golden Core",
-          "colour": 13618375
+          "colour": 16748248
         }
       },
       "requiredGroups": [],
@@ -273,7 +273,7 @@
       "type": "global",
       "modelId": "the_vault:deck_cores/golden_deck_core#inventory",
       "name": "Golden Core",
-      "colour": 13618375
+      "colour": 16748248
     },
     "empyreal": {
       "modifierValue": {
@@ -310,13 +310,13 @@
           },
           "modelId": "the_vault:deck_cores/lesser_empyreal_deck_core#inventory",
           "name": "Lesser Empyreal Core",
-          "colour": 13618375
+          "colour": 16748248
         }
       },
       "type": "slot",
       "modelId": "the_vault:deck_cores/empyreal_deck_core#inventory",
       "name": "Empyreal Core",
-      "colour": 13618375
+      "colour": 16748248
     },
     "pure": {
       "modifierValue": {
@@ -333,13 +333,13 @@
           },
           "modelId": "the_vault:deck_cores/lesser_pure_deck_core#inventory",
           "name": "Lesser Pure Core",
-          "colour": 13618375
+          "colour": 16748248
         }
       },
       "type": "non_foil_efficiency",
       "modelId": "the_vault:deck_cores/pure_deck_core#inventory",
       "name": "Pure Core",
-      "colour": 13618375
+      "colour": 16748248
     },
     "dummy": {
       "type": "dummy"

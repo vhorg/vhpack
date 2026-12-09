@@ -144,6 +144,18 @@
           "descriptionFormatted": "+%d%% Catalyst Fragments",
           "icon": "the_vault:gui/modifiers/more_catalyst"
         }
+      },
+      "the_vault:iridescent": {
+        "properties": {
+          "chance": 0.5
+        },
+        "display": {
+          "name": "Iridescent",
+          "color": "#6FE3E8",
+          "description": "+50% Catalyst Fragments",
+          "descriptionFormatted": "+%d%% Catalyst Fragments",
+          "icon": "the_vault:gui/modifiers/more_catalyst"
+        }
       }
     },
     "the_vault:modifier_type/chance_chest_trap": {
@@ -1828,7 +1840,7 @@
         },
         "display": {
           "name": "Moon Boots",
-          "color": "#bbf333",
+          "color": "#bc2525",
           "description": "-25% Gravity: you jump higher and fall slower",
           "descriptionFormatted": "-%d%% Gravity: you jump higher and fall slower",
           "icon": "the_vault:gui/modifiers/weightless"
@@ -2634,79 +2646,79 @@
       },
       "the_vault:inert": {
         "properties": {
-          "stat": "cooldown_reduction",
-          "addend": -0.1
+          "stat": "cooldown_speed",
+          "addend": -0.5
         },
         "display": {
           "name": "Inert",
           "color": "#6DACB5",
-          "description": "-10% Cooldown Reduction",
-          "descriptionFormatted": "%d%% Cooldown Reduction",
+          "description": "-50% Cooldown Speed",
+          "descriptionFormatted": "%d%% Cooldown Speed",
           "icon": "the_vault:gui/modifiers/inert"
         }
       },
       "the_vault:weakened_cdr": {
         "properties": {
-          "stat": "cooldown_reduction",
-          "addend": -0.2
+          "stat": "cooldown_speed",
+          "addend": -1.0
         },
         "display": {
-          "name": "Weakened CDR",
+          "name": "Weakened Cooldowns",
           "color": "#6DACB5",
-          "description": "-20% Cooldown Reduction",
-          "descriptionFormatted": "%d%% Cooldown Reduction",
+          "description": "-100% Cooldown Speed",
+          "descriptionFormatted": "%d%% Cooldown Speed",
           "icon": "the_vault:gui/modifiers/inert"
         }
       },
       "the_vault:cooldown_reduction": {
         "properties": {
-          "stat": "cooldown_reduction",
-          "addend": 0.8
+          "stat": "cooldown_speed",
+          "addend": 4.0
         },
         "display": {
-          "name": "CDR",
+          "name": "Cooldown Speed",
           "color": "#6DACB5",
-          "description": "+80% Cooldown Reduction",
-          "descriptionFormatted": "%d%% Cooldown Reduction",
+          "description": "+400% Cooldown Speed",
+          "descriptionFormatted": "%d%% Cooldown Speed",
           "icon": "the_vault:gui/modifiers/inert"
         }
       },
       "the_vault:cooldown_down": {
         "properties": {
-          "stat": "cooldown_reduction",
-          "addend": 0.2
+          "stat": "cooldown_speed",
+          "addend": 1.0
         },
         "display": {
-          "name": "Cooldown Reduction",
+          "name": "Cooldown Speed",
           "color": "#6DACB5",
-          "description": "+20% Cooldown Reduction",
-          "descriptionFormatted": "%d%% Cooldown Reduction",
+          "description": "+100% Cooldown Speed",
+          "descriptionFormatted": "%d%% Cooldown Speed",
           "icon": "the_vault:gui/modifiers/inert"
         }
       },
       "the_vault:cdr_5": {
         "properties": {
-          "stat": "cooldown_reduction",
-          "addend": 0.05
+          "stat": "cooldown_speed",
+          "addend": 0.25
         },
         "display": {
-          "name": "Cooldown Reduction",
+          "name": "Cooldown Speed",
           "color": "#6DACB5",
-          "description": "+5% Cooldown Reduction",
-          "descriptionFormatted": "%d%% Cooldown Reduction",
+          "description": "+25% Cooldown Speed",
+          "descriptionFormatted": "%d%% Cooldown Speed",
           "icon": "the_vault:gui/modifiers/inert"
         }
       },
       "the_vault:wendarr_cdr": {
         "properties": {
-          "stat": "cooldown_reduction",
-          "addend": 0.5
+          "stat": "cooldown_speed",
+          "addend": 2.5
         },
         "display": {
-          "name": "Inert",
+          "name": "Cooldown Speed",
           "color": "#6DACB5",
-          "description": "+50% Cooldown Reduction",
-          "descriptionFormatted": "%d%% Cooldown Reduction",
+          "description": "+250% Cooldown Speed",
+          "descriptionFormatted": "%d%% Cooldown Speed",
           "icon": "the_vault:gui/modifiers/inert"
         }
       },
@@ -2845,17 +2857,17 @@
       },
       "the_vault:wendarr_favour_3": {
         "properties": {
-          "stat": "cooldown_reduction",
-          "addend": 0.005,
+          "stat": "cooldown_speed",
+          "addend": 0.025,
           "reputation": {
-            "addendPerLevel": 0.005
+            "addendPerLevel": 0.025
           }
         },
         "display": {
           "name": "Wendarr's Favour",
           "color": "#FF5555",
-          "description": "+0.5% Cooldown Reduction",
-          "descriptionFormatted": "+%d%% Cooldown Reduction",
+          "description": "+2.5% Cooldown Speed",
+          "descriptionFormatted": "+%d%% Cooldown Speed",
           "icon": "the_vault:gui/modifiers/god_token_wendarr"
         }
       },
@@ -3548,19 +3560,6 @@
           "descriptionFormatted": "+%d%% Coin Piles",
           "icon": "the_vault:gui/modifiers/wealthy"
         }
-      },
-      "the_vault:spawner_cascade": {
-        "properties": {
-          "filter": "the_vault:spawner_cascade",
-          "chance": 0.3
-        },
-        "display": {
-          "name": "Spawned",
-          "color": "#c90d73",
-          "description": "+30% Spawners",
-          "descriptionFormatted": "+%d%% Spawners",
-          "icon": "the_vault:gui/modifiers/wealhty"
-        }
       }
     },
     "the_vault:modifier_type/chance_champion": {
@@ -3655,7 +3654,7 @@
         "display": {
           "name": "Buffed",
           "color": "#bbf333",
-          "description": "Adds Mana Regen, Cooldown Reduction, Damage, Ability Power, Movement Speed and Health",
+          "description": "Adds Mana Regen, Cooldown Speed, Damage, Ability Power, Movement Speed and Health",
           "icon": "the_vault:gui/modifiers/stronk"
         }
       },
@@ -4061,13 +4060,15 @@
         "properties": {
           "children": {
             "the_vault:rotten": 1,
-            "the_vault:extra_reinforced": 1
+            "the_vault:extra_reinforced": 1,
+            "the_vault:no_companion": 1,
+            "the_vault:no_temporal": 1
           }
         },
         "display": {
           "name": "Raid",
           "color": "#d89e01",
-          "description": "No Vault Fruit can be used, and you take no durability damage.",
+          "description": "Companions don't join, no Vault Fruit or temporal items can be used, and you take no durability damage.",
           "icon": "the_vault:gui/modifiers/raid"
         }
       },
@@ -4081,7 +4082,7 @@
         "display": {
           "name": "Weakened Powers",
           "color": "#bc2525",
-          "description": "Lose 20% Cooldown Reduction and 25% Mana Regeneration",
+          "description": "Lose 100% Cooldown Speed and 25% Mana Regeneration",
           "icon": "the_vault:gui/modifiers/inert"
         }
       },
@@ -4154,7 +4155,7 @@
         "display": {
           "name": "Wendarr's Favour",
           "color": "#d89e01",
-          "description": "+100% Mana Regeneration & +50% Cooldown Reduction",
+          "description": "+100% Mana Regeneration & +250% Cooldown Speed",
           "icon": "the_vault:gui/modifiers/god_token_wendarr"
         }
       },
@@ -4192,14 +4193,13 @@
           "children": {
             "the_vault:no_companion": 1,
             "the_vault:rotten": 1,
-            "the_vault:locked": 1,
             "the_vault:no_temporal": 1
           }
         },
         "display": {
           "name": "Challenge",
           "color": "#FFB347",
-          "description": "This vault is a challenge: no companions, Vault Fruit does not extend time, temporal modifiers can't be used and you can't bail out.",
+          "description": "This vault is a challenge: no companions, Vault Fruit does not extend time and temporal modifiers can't be used.",
           "icon": "the_vault:gui/modifiers/challenging"
         }
       },
@@ -4511,7 +4511,7 @@
             "minecraft:redstone_wire",
             "minecraft:redstone_torch",
             "minecraft:comparator",
-            "ispawner:spawner",
+            "the_vault:vault_spawner",
             "minecraft:black_stained_glass",
             "the_vault:yellow_puzzle_concrete",
             "the_vault:pink_puzzle_concrete",
@@ -4553,7 +4553,7 @@
         "properties": {
           "probability": 1.0,
           "whitelist": [
-            "ispawner:spawner"
+            "the_vault:vault_spawner"
           ],
           "fullBlock": [
             {
