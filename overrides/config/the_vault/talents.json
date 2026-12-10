@@ -10,7 +10,7 @@
           {
             "type": "gear_attribute",
             "attribute": "the_vault:ability_power",
-            "value": 4.0,
+            "value": 35.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
@@ -19,7 +19,7 @@
           {
             "type": "gear_attribute",
             "attribute": "the_vault:ability_power",
-            "value": 8.0,
+            "value": 70.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
@@ -69,7 +69,7 @@
           {
             "type": "gear_attribute",
             "attribute": "the_vault:attack_damage",
-            "value": 4.0,
+            "value": 30.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
@@ -78,7 +78,7 @@
           {
             "type": "gear_attribute",
             "attribute": "the_vault:attack_damage",
-            "value": 8.0,
+            "value": 60.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
@@ -2827,7 +2827,7 @@
           {
             "type": "gear_attribute",
             "attribute": "the_vault:attack_damage",
-            "value": 6.0,
+            "value": 45.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
@@ -2836,7 +2836,7 @@
           {
             "type": "gear_attribute",
             "attribute": "the_vault:attack_damage",
-            "value": 12.0,
+            "value": 90.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
@@ -2852,7 +2852,7 @@
           {
             "type": "stacking_gear_attribute",
             "attribute": "the_vault:damage_increase",
-            "value": 0.03,
+            "value": 0.09,
             "effect": "the_vault:battle_trance",
             "durationTicks": 80,
             "maxStacks": 4,
@@ -2864,7 +2864,7 @@
           {
             "type": "stacking_gear_attribute",
             "attribute": "the_vault:damage_increase",
-            "value": 0.03,
+            "value": 0.09,
             "effect": "the_vault:battle_trance",
             "durationTicks": 120,
             "maxStacks": 6,
@@ -2876,7 +2876,7 @@
           {
             "type": "stacking_gear_attribute",
             "attribute": "the_vault:damage_increase",
-            "value": 0.03,
+            "value": 0.09,
             "effect": "the_vault:battle_trance",
             "durationTicks": 160,
             "maxStacks": 8,
@@ -2888,7 +2888,7 @@
           {
             "type": "stacking_gear_attribute",
             "attribute": "the_vault:damage_increase",
-            "value": 0.03,
+            "value": 0.09,
             "effect": "the_vault:battle_trance",
             "durationTicks": 200,
             "maxStacks": 10,
@@ -2907,7 +2907,7 @@
           {
             "type": "gear_attribute",
             "attribute": "the_vault:ability_power",
-            "value": 4.0,
+            "value": 35.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
@@ -2916,7 +2916,7 @@
           {
             "type": "gear_attribute",
             "attribute": "the_vault:ability_power",
-            "value": 8.0,
+            "value": 70.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,

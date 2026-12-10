@@ -4897,23 +4897,8 @@
         "items": [
           {
             "item": "the_vault:booster_pack",
-            "nbt": "{id:\"the_vault:arcane_pack\"}",
-            "amount": 1
-          },
-          {
-            "item": "the_vault:booster_pack",
-            "nbt": "{id:\"the_vault:evolution_pack\"}",
-            "amount": 1
-          },
-          {
-            "item": "the_vault:booster_pack",
-            "nbt": "{id:\"the_vault:resource_pack\"}",
-            "amount": 1
-          },
-          {
-            "item": "the_vault:booster_pack",
-            "nbt": "{id:\"the_vault:stat_pack\"}",
-            "amount": 1
+            "nbt": "{id:\"the_vault:mix_pack\"}",
+            "amount": 4
           }
         ],
         "vaultExp": 0
@@ -4956,7 +4941,7 @@
             "color": "$questHighlight"
           },
           {
-            "text": " cards add a little for every matching card in the right spot, up to 30%. Rainbow links count each different colour next to them instead, up to 52%. Every resource card keeps its own task.",
+            "text": " cards are worth a little more for every matching card in the right spot. Rainbow links count each different colour next to them instead. Every resource card keeps its own task.",
             "color": "$text"
           }
         ]

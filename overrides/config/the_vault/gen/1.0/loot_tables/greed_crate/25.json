@@ -152,6 +152,30 @@
           }
         }
       ]
+    },
+    {
+      "roll": {
+        "type": "constant",
+        "count": 1
+      },
+      "pool": [
+        {
+          "weight": 1600,
+          "item": {
+            "id": "the_vault:greed_trinket",
+            "count": {
+              "type": "constant",
+              "count": 1
+            }
+          }
+        },
+        {
+          "weight": 8400,
+          "item": {
+            "id": "minecraft:air"
+          }
+        }
+      ]
     }
   ]
 }

@@ -8,14 +8,13 @@
     1.0
   ],
   "foilBonus": 0.1,
-  "linkCap": 0.3,
-  "rainbowLinkCap": 0.52,
-  "linkFullAt": {
-    "ADJACENT": 4,
-    "DIAGONAL": 4,
-    "RAINBOW": 4
+  "linkStepPerCard": {
+    "COLUMN": 0.06,
+    "SURROUNDING": 0.06,
+    "ADJACENT": 0.075,
+    "DIAGONAL": 0.075,
+    "RAINBOW": 0.155
   },
-  "linkFullAtDefault": 5,
   "greaterFallback": 1.25,
   "legendaryFallback": 2.0,
   "defaultShape": "standard",

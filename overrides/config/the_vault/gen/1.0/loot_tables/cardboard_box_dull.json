@@ -12,7 +12,7 @@
           {
           "weight": 127,
           "item": {
-            "id": "minecraft:paper",
+            "id": "the_vault:magic_silk",
             "count": {
               "type": "uniform",
               "min": 1,

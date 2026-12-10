@@ -2235,7 +2235,15 @@
           "color": "$ability_power"
         },
         {
-          "text": " to all mobs in a ",
+          "text": " to the ",
+          "color": "$text"
+        },
+        {
+          "text": "nearest mobs",
+          "color": "$maxTargets"
+        },
+        {
+          "text": " in a ",
           "color": "$text"
         },
         {
@@ -2276,6 +2284,7 @@
         "manaCost",
         "adjustedDuration",
         "adjustedRadius",
+        "maxTargets",
         "ability_power",
         "delay"
       ],
@@ -2284,6 +2293,7 @@
         "manaCost",
         "adjustedDuration",
         "adjustedRadius",
+        "maxTargets",
         "ability_power",
         "delay"
       ]

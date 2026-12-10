@@ -888,72 +888,12 @@
                         "item": {
                             "ITEM": "the_vault:booster_pack",
                             "AMOUNT": 1,
-                            "NBT": "{\"id\": \"the_vault:stat_pack\"}"
-                        },
-                        "minPrice": 2000,
-                        "maxPrice": 2400
-                    },
-                    "weight": 16
-                },
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:booster_pack",
-                            "AMOUNT": 1,
                             "NBT": "{\"id\": \"the_vault:mix_pack\"}"
                         },
                         "minPrice": 2000,
                         "maxPrice": 2400
                     },
-                    "weight": 16
-                },
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:booster_pack",
-                            "AMOUNT": 1,
-                            "NBT": "{\"id\": \"the_vault:resource_pack\"}"
-                        },
-                        "minPrice": 2000,
-                        "maxPrice": 2400
-                    },
-                    "weight": 16
-                },
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:booster_pack",
-                            "AMOUNT": 1,
-                            "NBT": "{\"id\": \"the_vault:arcane_pack\"}"
-                        },
-                        "minPrice": 2000,
-                        "maxPrice": 2400
-                    },
-                    "weight": 12
-                },
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:booster_pack",
-                            "AMOUNT": 1,
-                            "NBT": "{\"id\": \"the_vault:mega_arcane_pack\"}"
-                        },
-                        "minPrice": 2000,
-                        "maxPrice": 2400
-                    },
-                    "weight": 3
-                },
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:booster_pack",
-                            "AMOUNT": 1,
-                            "NBT": "{\"id\": \"the_vault:mega_stat_pack\"}"
-                        },
-                        "minPrice": 2000,
-                        "maxPrice": 2400
-                    },
-                    "weight": 3
+                    "weight": 60
                 },
                 {
                     "value": {
@@ -965,7 +905,7 @@
                         "minPrice": 2000,
                         "maxPrice": 2400
                     },
-                    "weight": 3
+                    "weight": 9
                 },
                 {
                     "value": {
@@ -1359,72 +1299,12 @@
                         "item": {
                             "ITEM": "the_vault:booster_pack",
                             "AMOUNT": 1,
-                            "NBT": "{\"id\": \"the_vault:stat_pack\"}"
-                        },
-                        "minPrice": 2000,
-                        "maxPrice": 2400
-                    },
-                    "weight": 16
-                },
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:booster_pack",
-                            "AMOUNT": 1,
                             "NBT": "{\"id\": \"the_vault:mix_pack\"}"
                         },
                         "minPrice": 2000,
                         "maxPrice": 2400
                     },
-                    "weight": 16
-                },
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:booster_pack",
-                            "AMOUNT": 1,
-                            "NBT": "{\"id\": \"the_vault:resource_pack\"}"
-                        },
-                        "minPrice": 2000,
-                        "maxPrice": 2400
-                    },
-                    "weight": 16
-                },
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:booster_pack",
-                            "AMOUNT": 1,
-                            "NBT": "{\"id\": \"the_vault:arcane_pack\"}"
-                        },
-                        "minPrice": 2000,
-                        "maxPrice": 2400
-                    },
-                    "weight": 12
-                },
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:booster_pack",
-                            "AMOUNT": 1,
-                            "NBT": "{\"id\": \"the_vault:mega_arcane_pack\"}"
-                        },
-                        "minPrice": 2000,
-                        "maxPrice": 2400
-                    },
-                    "weight": 3
-                },
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:booster_pack",
-                            "AMOUNT": 1,
-                            "NBT": "{\"id\": \"the_vault:mega_stat_pack\"}"
-                        },
-                        "minPrice": 2000,
-                        "maxPrice": 2400
-                    },
-                    "weight": 3
+                    "weight": 60
                 },
                 {
                     "value": {
@@ -1436,7 +1316,7 @@
                         "minPrice": 2000,
                         "maxPrice": 2400
                     },
-                    "weight": 3
+                    "weight": 9
                 },
                 {
                     "value": {
@@ -1747,60 +1627,24 @@
                     "item": {
                         "ITEM": "the_vault:booster_pack",
                         "AMOUNT": 1,
-                        "NBT": "{\"id\": \"the_vault:resource_pack\"}"
+                        "NBT": "{\"id\": \"the_vault:mix_pack\"}"
                     },
                     "minPrice": 4000,
                     "maxPrice": 8000
                 },
-                "weight": 5
+                "weight": 15
             },
             {
                 "value": {
                     "item": {
                         "ITEM": "the_vault:booster_pack",
                         "AMOUNT": 1,
-                        "NBT": "{\"id\": \"the_vault:arcane_pack\"}"
+                        "NBT": "{\"id\": \"the_vault:mega_mix_pack\"}"
                     },
                     "minPrice": 4000,
                     "maxPrice": 8000
                 },
-                "weight": 5
-            },
-            {
-                "value": {
-                    "item": {
-                        "ITEM": "the_vault:booster_pack",
-                        "AMOUNT": 1,
-                        "NBT": "{\"id\": \"the_vault:evolution_pack\"}"
-                    },
-                    "minPrice": 4000,
-                    "maxPrice": 8000
-                },
-                "weight": 5
-            },
-            {
-                "value": {
-                    "item": {
-                        "ITEM": "the_vault:booster_pack",
-                        "AMOUNT": 1,
-                        "NBT": "{\"id\": \"the_vault:mega_arcane_pack\"}"
-                    },
-                    "minPrice": 4000,
-                    "maxPrice": 8000
-                },
-                "weight": 3
-            },
-            {
-                "value": {
-                    "item": {
-                        "ITEM": "the_vault:booster_pack",
-                        "AMOUNT": 1,
-                        "NBT": "{\"id\": \"the_vault:mega_evolution_pack\"}"
-                    },
-                    "minPrice": 4000,
-                    "maxPrice": 8000
-                },
-                "weight": 3
+                "weight": 6
             },
             {
                 "value": {

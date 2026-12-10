@@ -1278,6 +1278,24 @@
           "rollGroup": "the_vault:added_ability_level"
         },
         {
+          "affix": "mod_added_ability_level_stormarrow",
+          "group": "ModAbility",
+          "rollWeight": 100.0,
+          "rollGroup": "the_vault:added_ability_level"
+        },
+        {
+          "affix": "mod_added_ability_level_necromancy",
+          "group": "ModAbility",
+          "rollWeight": 100.0,
+          "rollGroup": "the_vault:added_ability_level"
+        },
+        {
+          "affix": "mod_added_ability_level_shield_bash",
+          "group": "ModAbility",
+          "rollWeight": 100.0,
+          "rollGroup": "the_vault:added_ability_level"
+        },
+        {
           "affix": "mod_effect_avoidance",
           "group": "mod_effect_avoidance",
           "rollWeight": 100.0
@@ -4567,6 +4585,24 @@
         },
         {
           "affix": "mod_added_ability_level_lightning_strike",
+          "group": "ModAbility",
+          "rollWeight": 100.0,
+          "rollGroup": "the_vault:added_ability_level"
+        },
+        {
+          "affix": "mod_added_ability_level_stormarrow",
+          "group": "ModAbility",
+          "rollWeight": 100.0,
+          "rollGroup": "the_vault:added_ability_level"
+        },
+        {
+          "affix": "mod_added_ability_level_necromancy",
+          "group": "ModAbility",
+          "rollWeight": 100.0,
+          "rollGroup": "the_vault:added_ability_level"
+        },
+        {
+          "affix": "mod_added_ability_level_shield_bash",
           "group": "ModAbility",
           "rollWeight": 100.0,
           "rollGroup": "the_vault:added_ability_level"
@@ -17337,6 +17373,18 @@
         },
         {
           "affix": "mod_added_ability_level_lightning_strike",
+          "group": "ModAbility",
+          "rollWeight": 100.0,
+          "rollGroup": "the_vault:added_ability_level"
+        },
+        {
+          "affix": "mod_added_ability_level_stormarrow",
+          "group": "ModAbility",
+          "rollWeight": 100.0,
+          "rollGroup": "the_vault:added_ability_level"
+        },
+        {
+          "affix": "mod_added_ability_level_necromancy",
           "group": "ModAbility",
           "rollWeight": 100.0,
           "rollGroup": "the_vault:added_ability_level"

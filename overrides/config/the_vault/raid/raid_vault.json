@@ -527,7 +527,49 @@
       "modifier": "",
       "display": "name_effect",
       "explain": true
-}
+},
+    {
+      "key": "etching",
+      "name": "Etching",
+      "card": "",
+      "detail": "An etching of the raid's Greed Tier goes into the Hoard",
+      "icon": "the_vault:gui/modifiers/greedy",
+      "color": "#C98BFF",
+      "weight": 25,
+      "fromWave": 3,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+    },
+    {
+      "key": "greed_crate",
+      "name": "Greed Crate",
+      "card": "",
+      "detail": "A Greed Crate of the raid's Greed Tier goes into the Hoard",
+      "icon": "the_vault:gui/modifiers/greed",
+      "color": "#F2C94C",
+      "weight": 8,
+      "fromWave": 6,
+      "oncePerRaid": false,
+      "value": 0.0,
+      "countMin": 0,
+      "countMax": 0,
+      "seconds": 0,
+      "radius": 0.0,
+      "rareFromWave": 0,
+      "gloryPercent": 0,
+      "modifier": "",
+      "display": "name_effect",
+      "explain": false
+    }
   ],
   "banes": [
     {
@@ -749,7 +791,7 @@
       "color": "#FF5544",
       "weight": 40,
       "fromWave": 9,
-      "oncePerRaid": false,
+      "oncePerRaid": true,
       "value": 0.0,
       "countMin": 0,
       "countMax": 0,
@@ -1032,26 +1074,18 @@
     ],
     "boosterPacks": [
       {
-        "name": "Arcane Booster Pack",
+        "name": "Mega Mixed Booster Pack",
         "item": {
           "item": "the_vault:booster_pack",
-          "nbt": "{id:\"the_vault:arcane_pack\"}",
+          "nbt": "{id:\"the_vault:mega_mix_pack\"}",
           "amount": 1
         }
       },
       {
-        "name": "Evolution Booster Pack",
+        "name": "Foil Pack",
         "item": {
           "item": "the_vault:booster_pack",
-          "nbt": "{id:\"the_vault:evolution_pack\"}",
-          "amount": 1
-        }
-      },
-      {
-        "name": "Resource Booster Pack",
-        "item": {
-          "item": "the_vault:booster_pack",
-          "nbt": "{id:\"the_vault:resource_pack\"}",
+          "nbt": "{id:\"the_vault:shiny_pack\"}",
           "amount": 1
         }
       }

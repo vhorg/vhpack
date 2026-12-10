@@ -423,66 +423,6 @@
           }
         },
         {
-          "weight": 50,
-          "item": {
-            "id": "the_vault:map_marker",
-            "nbt": {
-              "display": {
-                  "color": 16711680
-                }
-              },
-              "count": {
-                "type": "constant",
-                "count": 4
-              }
-          }
-        },
-        {
-          "weight": 50,
-          "item": {
-            "id": "the_vault:map_marker",
-            "nbt": {
-              "display": {
-                  "color": 16776960
-              }
-            },
-              "count": {
-                "type": "constant",
-                "count": 4
-              }
-          }
-        },
-        {
-          "weight": 50,
-          "item": {
-            "id": "the_vault:map_marker",
-            "nbt": {
-              "display": {
-                  "color": 255
-                }
-              },
-              "count": {
-                "type": "constant",
-                "count": 4
-              }
-          }
-        },
-        {
-          "weight": 50,
-          "item": {
-            "id": "the_vault:map_marker",
-            "nbt": {
-              "display": {
-                  "color": 65280
-              }
-            },
-              "count": {
-                "type": "constant",
-                "count": 4
-              }
-          }
-        },
-        {
           "weight": 700,
           "item": {
             "id": "the_vault:hearty_apple",

@@ -15224,14 +15224,14 @@
         "text": ".\n\n1 "
       },
       {
-        "text": "+4",
+        "text": "+30",
         "color": "#C23627"
       },
       {
         "text": "\n2 "
       },
       {
-        "text": "+8",
+        "text": "+60",
         "color": "#C23627"
       }
     ],
@@ -15676,14 +15676,14 @@
         "text": ".\n\n1 "
       },
       {
-        "text": "+4",
+        "text": "+35",
         "color": "#FF00CB"
       },
       {
         "text": "\n2 "
       },
       {
-        "text": "+8",
+        "text": "+70",
         "color": "#FF00CB"
       }
     ],
@@ -16079,7 +16079,7 @@
     ],
     "CrateTier": [
       {
-        "text": "Completion crates roll one Item Quantity tier higher."
+        "text": "Completion crates roll one Crate Tier higher."
       }
     ],
     "BlackMarketer": [
@@ -16118,14 +16118,14 @@
         "text": ". Values shown are from this node only.\n\n1 "
       },
       {
-        "text": "+6",
+        "text": "+45",
         "color": "#C23627"
       },
       {
         "text": "\n2 "
       },
       {
-        "text": "+12",
+        "text": "+90",
         "color": "#C23627"
       }
     ],
@@ -16141,14 +16141,14 @@
         "text": ". Values shown are from this node only.\n\n1 "
       },
       {
-        "text": "+4",
+        "text": "+35",
         "color": "#FF00CB"
       },
       {
         "text": "\n2 "
       },
       {
-        "text": "+8",
+        "text": "+70",
         "color": "#FF00CB"
       }
     ],
@@ -16463,7 +16463,7 @@
         "text": "Killing a mob grants "
       },
       {
-        "text": "+3% increased Attack Damage",
+        "text": "+9% increased Attack Damage",
         "color": "#FF6B00"
       },
       {

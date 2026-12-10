@@ -11,7 +11,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Vault Hunters Official Pack (3rd Ed.)",
-  "version": "3.22.2",
+  "version": "3.22.3",
   "author": "",
   "overrides": "overrides",
   "files": [
@@ -438,6 +438,12 @@
     {
       "projectID": 55438,
       "fileID": 4374992,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1788116,
+      "fileID": 10030454,
       "required": true,
       "isLocked": false
     },
@@ -934,6 +940,12 @@
       "isLocked": false
     },
     {
+      "projectID": 952507,
+      "fileID": 9871778,
+      "required": true,
+      "isLocked": false
+    },
+    {
       "projectID": 416089,
       "fileID": 7081806,
       "required": true,
@@ -970,26 +982,14 @@
       "isLocked": false
     },
     {
-      "projectID": 1788116,
-      "fileID": 10030454,
-      "required": true,
-      "isLocked": false
-    },
-    {
       "projectID": 458203,
-      "fileID": 10172725,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 952507,
-      "fileID": 9871778,
+      "fileID": 10202757,
       "required": true,
       "isLocked": false
     },
     {
       "projectID": 867003,
-      "fileID": 10172718,
+      "fileID": 10202755,
       "required": true,
       "isLocked": false
     }

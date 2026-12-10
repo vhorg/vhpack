@@ -658,7 +658,7 @@
       "color": 14076214,
       "weight": 10,
       "textureIndex": 68,
-      "affixType": ["SUFFIX"]
+      "affixType": ["PREFIX", "SUFFIX"]
     },
     "AbilityLevelGrenade": {
       "tags": [

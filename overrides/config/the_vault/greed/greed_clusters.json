@@ -185,12 +185,6 @@
       "amount": 0.25,
       "costShare": 0.08,
       "modifier": "the_vault:chaos_chest_respawn"
-    },
-    "treasure_sense": {
-      "weight": 1.0,
-      "maxStacks": 1,
-      "amount": 24.0,
-      "costShare": 0.05
     }
   },
   "keyholderCostShare": 0.05,
